@@ -1,0 +1,130 @@
+# Credits
+
+Every prompt in this library is an original, agent-first formulation. The public engineering posts, projects, papers, and ideas listed below inspired them; none of the prompt text is a verbatim copy. External design and web-platform guidance is linked upstream rather than reproduced here, so those projects stay the source of truth.
+
+Each prompt also keeps its own `Sources:` line. This page collects those links and adds the inspirations that are referenced in a prompt's body or in the research notes behind it.
+
+## Improve
+
+### [improve/bugs.md](improve/bugs.md): Fix a reproducible bug
+
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@bcherny](https://x.com/bcherny/status/2136639215517786301), [@markomarinovic](https://x.com/markomarinovic/status/2137203600233513225)
+
+### [improve/cost.md](improve/cost.md): Reduce resource use
+
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193763924226372), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@seaplo_](https://x.com/seaplo_/status/2132901574573691219), [@janwilmake](https://x.com/janwilmake/status/2105944817884709178)
+
+### [improve/guardrails.md](improve/guardrails.md): Enforce agent rules and check documentation
+
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@bcherny](https://x.com/bcherny/status/2136639215517786301), [@ronanyeah](https://x.com/ronanyeah/status/2126801736925126941), [@mattpocockuk](https://x.com/mattpocockuk/status/2111708560715292675), [@simplifyinAI](https://x.com/simplifyinAI/status/2135745833790562581)
+
+### [improve/improve.md](improve/improve.md): Improve a codebase with evidence
+
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@DanielLockyer](https://x.com/DanielLockyer/status/2135408273688051896), [@thorstenball](https://x.com/thorstenball/status/2127762675665113136), [@poteto](https://x.com/poteto/status/2127183911050690606), [@mvanhorn](https://x.com/mvanhorn/status/2126782130005098519), [@poteto](https://x.com/poteto/status/2117437607940681849), [@Yuchenj_UW](https://x.com/Yuchenj_UW/status/2122034320823247091)
+- Idea: Eliyahu M. Goldratt's Theory of Constraints: a system's throughput is limited by its single biggest bottleneck, so relieve that bottleneck first and then remeasure.
+
+### [improve/simplify.md](improve/simplify.md): Remove clutter and simplify code
+
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137129226398470184), [@kostyniuk00 (compatibility)](https://x.com/kostyniuk00/status/2136802100671578275), [@theo](https://x.com/theo/status/2136193762397438207), [@championswimmer](https://x.com/championswimmer/status/2103926500198101334)
+
+### [improve/speed.md](improve/speed.md): Speed up runtime, builds, or CI
+
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412)
+- Idea: Eliyahu M. Goldratt's Theory of Constraints: a system's throughput is limited by its single biggest bottleneck, so relieve that bottleneck first and then remeasure.
+
+### [improve/tests.md](improve/tests.md): Improve or prune tests
+
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474)
+
+## Review
+
+### [review/agent-interfaces.md](review/agent-interfaces.md): Review interfaces used by agents
+
+- Sources: [@shadcn](https://x.com/shadcn/status/2123034938211815730), [@matt_ambrogi](https://x.com/matt_ambrogi/status/2122722680784687600), [@DavidKPiano](https://x.com/DavidKPiano/status/2101638219586797786), [@johnroodepic](https://x.com/johnroodepic/status/2100761162648539409)
+
+### [review/architecture.md](review/architecture.md): Review architecture layer by layer
+
+- Sources: [@zevorn86488](https://x.com/zevorn86488/status/2137173419099902439), [@steveruizok](https://x.com/steveruizok/status/2124233664326467953), [@jussisaur](https://x.com/jussisaur/status/2124089969413349738), [@thdxr](https://x.com/thdxr/status/2115141414384525605)
+- Further reading linked in the prompt: [mattpocock/skills: improve-codebase-architecture](https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture)
+
+### [review/critical-flows.md](review/critical-flows.md): Protect a critical user flow
+
+- Sources: [@alexlavaee](https://x.com/alexlavaee/status/2129634002181177590), [@KingBootoshi](https://x.com/KingBootoshi/status/2129532783521616088), [@bcherny](https://x.com/bcherny/status/2136639215517786301), [@headinthebox](https://x.com/headinthebox/status/2123493461685047633)
+
+### [review/merge-risk.md](review/merge-risk.md): Assess the risk of merging a change
+
+- Sources: [@zachlloydtweets](https://x.com/zachlloydtweets/status/2118808092066672933), [@BHolmesDev (Ben Holmes's post)](https://x.com/BHolmesDev/status/2118807366250721741)
+
+### [review/reliability.md](review/reliability.md): Audit reliability
+
+- Sources: [@markomarinovic](https://x.com/markomarinovic/status/2136861596882231364)
+
+## Agents
+
+### [agents/curate-prompts.md](agents/curate-prompts.md): Curate prompts and audit skills
+
+- Sources: [@Bentist](https://x.com/Bentist/status/2136316126522933457), [@cathrynlavery](https://x.com/cathrynlavery/status/2137032097261068473), [@wagslane](https://x.com/wagslane/status/2118146512349978783), [@housecor](https://x.com/housecor/status/2123757037985124469)
+
+### [agents/evals-from-history.md](agents/evals-from-history.md): Build agent evals from past failures
+
+- Sources: [@theo](https://x.com/theo/status/2136193760891724100)
+
+### [agents/orchestrator.md](agents/orchestrator.md): Coordinate delegated agent work
+
+- Sources: [@ryanflorence](https://x.com/ryanflorence/status/2134113319602831369), [@DanielLockyer](https://x.com/DanielLockyer/status/2135408273688051896), [@Steve_Yegge](https://x.com/Steve_Yegge/status/2121671447810888185), [@ira_kudriashova](https://x.com/ira_kudriashova/status/2088001409811918882), [@Austen](https://x.com/Austen/status/2116970432792330424)
+
+### [agents/shared-agent-home.md](agents/shared-agent-home.md): Plan a shared home for agent instructions
+
+- Sources: [@mattpocockuk](https://x.com/mattpocockuk/status/2120847356539400629), [home repo guide](https://www.aihero.dev/the-home-repo-pattern)
+
+### [agents/workflow-audit.md](agents/workflow-audit.md): Audit agent workflow efficiency
+
+- Sources: [@ryanthawks](https://x.com/ryanthawks/status/2137331677206552857), [@theo](https://x.com/theo/status/2136193755938222190), [@theo (tool calls)](https://x.com/theo/status/2136193757372686745), [@theo (retention)](https://x.com/theo/status/2136193754206015597), [@grok](https://x.com/grok/status/2123510361538105742), [@kentcdodds](https://x.com/kentcdodds/status/2124300654357491798), [@thdxr](https://x.com/thdxr/status/2122377981087674641)
+
+### [agents/working-instructions.md](agents/working-instructions.md): Lean agent working instructions
+
+- Sources: [@trq212](https://x.com/trq212/status/2136923689232855137), [@vineerpasam](https://x.com/vineerpasam/status/2137157569718468858), [@andrestaltz](https://x.com/andrestaltz/status/2133117186608865570), [@poteto](https://x.com/poteto/status/2127183911050690606), [@thorstenball](https://x.com/thorstenball/status/2127762675665113136), [@poteto](https://x.com/poteto/status/2104744961904394699), [@mattpocockuk](https://x.com/mattpocockuk/status/2115023694942662985), [@mitsuhiko](https://x.com/mitsuhiko/status/2123178624933339423), [@nateberkopec](https://x.com/nateberkopec/status/2121392732258341151), [Amazon minimal-change study](https://arxiv.org/abs/2612.04613)
+
+## Ops
+
+### [ops/agent-environment-audit.md](ops/agent-environment-audit.md): Audit an agent development environment
+
+- Sources: [@brian_lovin](https://x.com/brian_lovin/status/2119464457935945758), [@1Password](https://x.com/1Password/status/2121410540467609744)
+
+### [ops/ci-failures.md](ops/ci-failures.md): Diagnose CI failures from webhooks
+
+- Sources: [@theo](https://x.com/theo/status/2136175494228033739)
+
+### [ops/network-access.md](ops/network-access.md): Audit network access defensively
+
+- Sources: [@29meat_ai](https://x.com/29meat_ai/status/2137087112495456510), [@hqmank](https://x.com/hqmank/status/2114543584292536320)
+
+### [ops/triage.md](ops/triage.md): Triage stale issues and pull requests
+
+- Sources: [@theo](https://x.com/theo/status/2136193765660610755)
+
+## Research and design
+
+### [research-and-design/design.md](research-and-design/design.md): Design and build web interfaces
+
+- Inspirations: [@ryanflorence](https://x.com/ryanflorence/status/2130377648316801055) (several distinct UI directions, then refine the chosen one); [@rafalwilinski](https://x.com/rafalwilinski/status/2136056899002868005) (custom frontend ideas from past sessions); [@Ibelick](https://x.com/Ibelick/status/2128766346716500384) (extracting a design language from a visual reference); [@EstebanSuarez](https://x.com/EstebanSuarez/status/2123124118350610889) (interaction review); [@ctatedev](https://x.com/ctatedev/status/2122816672625275030) (interaction review); [@wesbos](https://x.com/wesbos/status/2113249938125553867) (comparing versions against a reference); [@imuratalpay](https://x.com/imuratalpay/status/2123745913063477684) (comparing versions against a reference)
+- Upstream references consulted live: [Hallmark](https://github.com/nutlope/hallmark); [Impeccable](https://github.com/pbakaus/impeccable); [Elaya's ai-design-skills](https://github.com/elayadesign/ai-design-skills), including [its landing-page guide](https://raw.githubusercontent.com/elayadesign/ai-design-skills/main/skills/landing-page-design/SKILL.md); [ui-sdk](https://github.com/vercel-labs/ui); [Goeist font](https://github.com/shadcn-labs/goeist-font); [Google Chrome's Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+### [research-and-design/evaluate-technology.md](research-and-design/evaluate-technology.md): Evaluate a technology against a real problem
+
+- Sources: [@mattpocockuk](https://x.com/mattpocockuk/status/2122618527840354327)
+
+### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem
+
+- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479)
+
+### [research-and-design/research.md](research-and-design/research.md): Research a technical problem
+
+- Sources: [@kitlangton](https://x.com/kitlangton/status/2137251262165111275), [@GuillaumeBardet](https://x.com/GuillaumeBardet/status/2118657239217041552)
+
+## Notes
+
+- [danielwh2/improve](https://github.com/danielwh2/improve) inspired the structure of the `improve/` lenses. Those prompts were rewritten in original wording during the originality pass.
+- The [Amazon minimal-change study](https://arxiv.org/abs/2612.04613) (Desai, Wu, and Sengamedu, "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It", accepted at the AAAI-27 Workshop on Agentic Software Engineering) informed the minimal-change rule in [agents/working-instructions.md](agents/working-instructions.md).
+- @theo's prompt series on speeding up and auditing agent workflows informed several prompts across `improve/`, `agents/`, and `ops/`.
+- [@simplifyinAI](https://x.com/simplifyinAI/status/2135745833790562581) inspired moving recurring agent mistakes from prose rules into enforced checks, used in [improve/guardrails.md](improve/guardrails.md).

@@ -1,0 +1,182 @@
+[
+  {
+    "query": "How can this repo be improved?",
+    "expected": "improve/improve"
+  },
+  {
+    "query": "Suggest improvements for this project",
+    "expected": "improve/improve"
+  },
+  {
+    "query": "The export crashes and returns wrong results",
+    "expected": "improve/bugs"
+  },
+  {
+    "query": "Find a regression in the parser",
+    "expected": "improve/bugs"
+  },
+  {
+    "query": "Remove dead code and duplicated types",
+    "expected": "improve/simplify"
+  },
+  {
+    "query": "Are these old browser polyfills still needed?",
+    "expected": "improve/simplify"
+  },
+  {
+    "query": "The app has high latency and slow startup time",
+    "expected": "improve/speed"
+  },
+  {
+    "query": "CI takes too long; make builds faster",
+    "expected": "improve/speed"
+  },
+  {
+    "query": "We have n+1 database queries and too many queries per request",
+    "expected": "improve/cost"
+  },
+  {
+    "query": "Reduce the network payload and bandwidth",
+    "expected": "improve/cost"
+  },
+  {
+    "query": "The test suite has flaky tests",
+    "expected": "improve/tests"
+  },
+  {
+    "query": "Playwright mocks no longer match the API",
+    "expected": "improve/tests"
+  },
+  {
+    "query": "Add a lint rule to enforce this convention",
+    "expected": "improve/guardrails"
+  },
+  {
+    "query": "Check for stale docs in the repository",
+    "expected": "improve/guardrails"
+  },
+  {
+    "query": "Look for a race condition between retries",
+    "expected": "review/reliability"
+  },
+  {
+    "query": "Could a migration break during rollback?",
+    "expected": "review/reliability"
+  },
+  {
+    "query": "Review the architecture of this unfamiliar codebase",
+    "expected": "review/architecture"
+  },
+  {
+    "query": "Protect the checkout flow from future changes",
+    "expected": "review/critical-flows"
+  },
+  {
+    "query": "Write agents.md working instructions",
+    "expected": "agents/working-instructions"
+  },
+  {
+    "query": "Delegate this task to multiple agents",
+    "expected": "agents/orchestrator"
+  },
+  {
+    "query": "Agents waste time on repeated tool calls",
+    "expected": "agents/workflow-audit"
+  },
+  {
+    "query": "Build evals from past agent failures",
+    "expected": "agents/evals-from-history"
+  },
+  {
+    "query": "Audit skills and find unused skills",
+    "expected": "agents/curate-prompts"
+  },
+  {
+    "query": "CI failed on main",
+    "expected": "ops/ci-failures"
+  },
+  {
+    "query": "Set up a webhook for CI alerts",
+    "expected": "ops/ci-failures"
+  },
+  {
+    "query": "Triage the backlog of stale issues",
+    "expected": "ops/triage"
+  },
+  {
+    "query": "Check whether our Tailscale ACL is too broad",
+    "expected": "ops/network-access"
+  },
+  {
+    "query": "Research the tradeoffs between these approaches",
+    "expected": "research-and-design/research"
+  },
+  {
+    "query": "Create a mockup to redesign this UI",
+    "expected": "research-and-design/design"
+  },
+  {
+    "query": "What is the meaning of this?",
+    "expected": "improve/improve"
+  },
+  {
+    "query": "Is this pull request safe to merge?",
+    "expected": "review/merge-risk"
+  },
+  {
+    "query": "Assess the merge risk of this diff",
+    "expected": "review/merge-risk"
+  },
+  {
+    "query": "Should we adopt this library? Evaluate this library against our problem",
+    "expected": "research-and-design/evaluate-technology"
+  },
+  {
+    "query": "Review our MCP server and its tool descriptions",
+    "expected": "review/agent-interfaces"
+  },
+  {
+    "query": "Audit my agent environment for stale worktrees",
+    "expected": "ops/agent-environment-audit"
+  },
+  {
+    "query": "Centralize skills that are duplicated across repositories",
+    "expected": "agents/shared-agent-home"
+  },
+  {
+    "query": "Explain how the billing subsystem works",
+    "expected": "research-and-design/explain-system"
+  },
+  {
+    "query": "Build a landing page for the product",
+    "expected": "research-and-design/design"
+  },
+  {
+    "query": "Write HTML and CSS for this form",
+    "expected": "research-and-design/design"
+  },
+  {
+    "query": "Modernize this client-side JavaScript with web platform features",
+    "expected": "research-and-design/design"
+  },
+  {
+    "query": "Agents keep repeating the same mistakes despite our rules",
+    "expected": "improve/guardrails"
+  },
+  {
+    "query": "This is a hard-to-navigate codebase with too many shallow modules",
+    "expected": "review/architecture"
+  },
+  {
+    "query": "Stop over-engineering my bug fixes with bloated diffs",
+    "expected": "agents/working-instructions"
+  },
+  {
+    "query": "Apply the theory of constraints to find the main bottleneck",
+    "expected": "improve/improve"
+  },
+  {
+    "query": "Find the bottleneck causing high latency",
+    "expected": "improve/speed"
+  }
+]

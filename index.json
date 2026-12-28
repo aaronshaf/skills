@@ -1,0 +1,777 @@
+{
+  "version": 1,
+  "repository": "aaronshaf/skills",
+  "fallback": "improve/improve",
+  "findings_schema": "schemas/findings.md",
+  "modes": {
+    "edit-or-audit": "local edits; audit = read-only",
+    "read-only": "read-only",
+    "gated": "read-only or draft; actions gated",
+    "local-edit": "local drafts; further action gated",
+    "standing": "standing instructions",
+    "delegated": "delegated local edits"
+  },
+  "prompts": [
+    {
+      "id": "improve/improve",
+      "title": "Improve a codebase with evidence",
+      "category": "improve",
+      "mode": "edit-or-audit",
+      "cost": "medium",
+      "scope": "one module or flow",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "general improvement",
+        "where to start improving this repo"
+      ],
+      "keywords": [
+        "improve this repo",
+        "improve the codebase",
+        "general improvement",
+        "where should i start",
+        "suggest improvements",
+        "how can this repo be improved",
+        "theory of constraints",
+        "primary bottleneck",
+        "main bottleneck"
+      ],
+      "summary": "Choose and make the most useful verifiable improvement.",
+      "path": "improve/improve.md"
+    },
+    {
+      "id": "improve/bugs",
+      "title": "Fix a reproducible bug",
+      "category": "improve",
+      "mode": "edit-or-audit",
+      "cost": "medium",
+      "scope": "one bug",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "wrong results or crashes",
+        "recurring regressions"
+      ],
+      "keywords": [
+        "bug",
+        "bugs",
+        "crash",
+        "crashes",
+        "wrong result",
+        "wrong results",
+        "incorrect",
+        "regression",
+        "regressions",
+        "broken behavior"
+      ],
+      "summary": "Find and fix one bug that gives a caller a wrong result.",
+      "path": "improve/bugs.md"
+    },
+    {
+      "id": "improve/cost",
+      "title": "Reduce resource use",
+      "category": "improve",
+      "mode": "edit-or-audit",
+      "cost": "medium",
+      "scope": "one operation",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "excess queries, memory, tokens, or network data",
+        "high CI or API spend"
+      ],
+      "keywords": [
+        "cost",
+        "costs",
+        "expensive",
+        "memory usage",
+        "memory leak",
+        "bandwidth",
+        "payload",
+        "n+1",
+        "too many queries",
+        "token usage",
+        "spend",
+        "bundle size",
+        "ci minutes",
+        "ci cost"
+      ],
+      "summary": "Reduce the resources needed to complete the same action.",
+      "path": "improve/cost.md"
+    },
+    {
+      "id": "improve/guardrails",
+      "title": "Enforce agent rules and check documentation",
+      "category": "improve",
+      "mode": "edit-or-audit",
+      "cost": "low",
+      "scope": "one rule set",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "long agent instructions",
+        "repeated mistakes",
+        "stale documentation"
+      ],
+      "keywords": [
+        "lint",
+        "lint rule",
+        "guardrails",
+        "stale docs",
+        "outdated documentation",
+        "documentation",
+        "long agents.md",
+        "enforce",
+        "prevent recurring",
+        "file size limit",
+        "oversized files",
+        "recurring agent mistakes",
+        "agents keep repeating",
+        "agent keeps repeating",
+        "inverted pyramid"
+      ],
+      "summary": "Replace checkable instructions with enforcement, prevent recurring bugs, or correct stale docs.",
+      "path": "improve/guardrails.md"
+    },
+    {
+      "id": "improve/simplify",
+      "title": "Remove clutter and simplify code",
+      "category": "improve",
+      "mode": "edit-or-audit",
+      "cost": "low",
+      "scope": "one module",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "duplicated or dead code",
+        "obsolete workarounds",
+        "agent clutter"
+      ],
+      "keywords": [
+        "dead code",
+        "duplicate",
+        "duplicated",
+        "duplication",
+        "slop",
+        "simplify",
+        "cleanup",
+        "clean up",
+        "polyfill",
+        "polyfills",
+        "workaround",
+        "workarounds",
+        "refactor",
+        "redundant types",
+        "subtraction pass",
+        "simplify this diff"
+      ],
+      "summary": "Simplify one area without changing behavior.",
+      "path": "improve/simplify.md"
+    },
+    {
+      "id": "improve/speed",
+      "title": "Speed up runtime, builds, or CI",
+      "category": "improve",
+      "mode": "edit-or-audit",
+      "cost": "medium",
+      "scope": "one operation",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "slow runtime, builds, or CI",
+        "slow JavaScript tooling"
+      ],
+      "keywords": [
+        "slow",
+        "latency",
+        "performance",
+        "faster",
+        "speed up",
+        "startup time",
+        "build time",
+        "ci takes",
+        "sequential awaits",
+        "parallelize requests",
+        "bottleneck",
+        "bottlenecks",
+        "theory of constraints"
+      ],
+      "summary": "Make the same work finish faster.",
+      "path": "improve/speed.md"
+    },
+    {
+      "id": "improve/tests",
+      "title": "Improve or prune tests",
+      "category": "improve",
+      "mode": "edit-or-audit",
+      "cost": "medium",
+      "scope": "one test area",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "weak, flaky, or redundant tests",
+        "outdated API mocks"
+      ],
+      "keywords": [
+        "flaky",
+        "tests",
+        "test suite",
+        "mocks",
+        "mock",
+        "playwright",
+        "coverage",
+        "mutation testing",
+        "exploratory testing",
+        "monkey testing"
+      ],
+      "summary": "Make tests catch more real faults, or remove tests that provide no protection.",
+      "path": "improve/tests.md"
+    },
+    {
+      "id": "review/agent-interfaces",
+      "title": "Review interfaces used by agents",
+      "category": "review",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "one tool set, CLI, or MCP server",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "agents misuse tools, CLIs, or MCP servers"
+      ],
+      "keywords": [
+        "agent interfaces",
+        "agent-facing",
+        "mcp server",
+        "mcp tools",
+        "tool definitions",
+        "tool descriptions",
+        "cli for agents",
+        "agents misuse",
+        "confusing tools"
+      ],
+      "summary": "Make tools and actions easier for agents to discover, use correctly, and recover from.",
+      "path": "review/agent-interfaces.md"
+    },
+    {
+      "id": "review/architecture",
+      "title": "Review architecture layer by layer",
+      "category": "review",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "one layer per approval",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "large or unfamiliar codebase",
+        "architecture review",
+        "hard-to-navigate codebase"
+      ],
+      "keywords": [
+        "architecture",
+        "architectural",
+        "unfamiliar codebase",
+        "large codebase",
+        "layer by layer",
+        "module boundaries",
+        "understand this codebase",
+        "hard to navigate",
+        "shallow modules",
+        "deep modules",
+        "deepen modules",
+        "scattered across",
+        "module navigability"
+      ],
+      "summary": "Review a large codebase from design intent down to implementation, or assess module depth and navigability.",
+      "path": "review/architecture.md"
+    },
+    {
+      "id": "review/critical-flows",
+      "title": "Protect a critical user flow",
+      "category": "review",
+      "mode": "edit-or-audit",
+      "cost": "high",
+      "scope": "one critical flow",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "critical user flow lacks protection"
+      ],
+      "keywords": [
+        "critical flow",
+        "critical flows",
+        "critical user flow",
+        "golden path",
+        "checkout flow",
+        "signup flow",
+        "end-to-end protection",
+        "protect"
+      ],
+      "summary": "Make regressions in one critical flow fail automatically.",
+      "path": "review/critical-flows.md"
+    },
+    {
+      "id": "review/merge-risk",
+      "title": "Assess the risk of merging a change",
+      "category": "review",
+      "mode": "read-only",
+      "cost": "low",
+      "scope": "one diff or pull request",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "pull request or diff needs a pre-merge risk review"
+      ],
+      "keywords": [
+        "merge risk",
+        "safe to merge",
+        "review this pr",
+        "review this pull request",
+        "review this diff",
+        "pre-merge",
+        "blast radius",
+        "risk of merging"
+      ],
+      "summary": "Assess one change before human review and suggest the cheapest ways to reduce risk.",
+      "path": "review/merge-risk.md"
+    },
+    {
+      "id": "review/reliability",
+      "title": "Audit reliability",
+      "category": "review",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "one lens; up to 5 flows",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "invalid states or race conditions",
+        "partial failures or unsafe deploys",
+        "silent errors or conflicting data"
+      ],
+      "keywords": [
+        "reliability",
+        "race",
+        "races",
+        "race condition",
+        "concurrency",
+        "retries",
+        "partial failure",
+        "silent failure",
+        "silent failures",
+        "rollback",
+        "migration",
+        "migrations",
+        "source of truth",
+        "invalid state"
+      ],
+      "summary": "Find reachable reliability failures and propose minimal fixes.",
+      "path": "review/reliability.md"
+    },
+    {
+      "id": "agents/curate-prompts",
+      "title": "Curate prompts and audit skills",
+      "category": "agents",
+      "mode": "edit-or-audit",
+      "cost": "low",
+      "scope": "up to 20 prompts or skills",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "add or merge prompts",
+        "audit unused skills"
+      ],
+      "keywords": [
+        "curate",
+        "prompt library",
+        "prompts repo",
+        "new prompt",
+        "unused skills",
+        "audit skills",
+        "merge prompts",
+        "overlapping skills"
+      ],
+      "summary": "Maintain this agent prompt library or audit existing instructions and skills.",
+      "path": "agents/curate-prompts.md"
+    },
+    {
+      "id": "agents/evals-from-history",
+      "title": "Build agent evals from past failures",
+      "category": "agents",
+      "mode": "local-edit",
+      "cost": "high",
+      "scope": "3–5 eval cases",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "agents repeatedly fail the same task"
+      ],
+      "keywords": [
+        "eval",
+        "evals",
+        "evaluation",
+        "agent failures",
+        "agent keeps failing",
+        "benchmark agent",
+        "reproducible agent failure"
+      ],
+      "summary": "Turn recurring agent failures into reproducible evals and improve the agent against them.",
+      "path": "agents/evals-from-history.md"
+    },
+    {
+      "id": "agents/orchestrator",
+      "title": "Coordinate delegated agent work",
+      "category": "agents",
+      "mode": "delegated",
+      "cost": "high",
+      "scope": "up to 3 workers",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "user wants work delegated to multiple agents"
+      ],
+      "keywords": [
+        "orchestrate",
+        "orchestrator",
+        "delegate",
+        "subagents",
+        "multiple agents",
+        "parallel agents",
+        "coordinate agents"
+      ],
+      "summary": "Delegate a task to workers and return concise summaries and decisions.",
+      "path": "agents/orchestrator.md"
+    },
+    {
+      "id": "agents/shared-agent-home",
+      "title": "Plan a shared home for agent instructions",
+      "category": "agents",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "up to 10 named repos",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "agent instructions and skills are duplicated across repositories"
+      ],
+      "keywords": [
+        "shared agent home",
+        "home repo",
+        "shared instructions",
+        "share skills",
+        "across repositories",
+        "across repos",
+        "centralize skills",
+        "duplicate skills"
+      ],
+      "summary": "Plan one central source for instructions and skills shared by several repositories.",
+      "path": "agents/shared-agent-home.md"
+    },
+    {
+      "id": "agents/workflow-audit",
+      "title": "Audit agent workflow efficiency",
+      "category": "agents",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "up to 20 sessions",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "agents waste compute or repeat tool calls"
+      ],
+      "keywords": [
+        "agent workflow",
+        "tool calls",
+        "agent cpu",
+        "agents waste",
+        "repeated tool calls",
+        "leftover dev servers",
+        "session retention",
+        "agent history",
+        "simulators",
+        "orphaned processes"
+      ],
+      "summary": "Find wasted compute, slow tool calls, and repeated work in past agent sessions.",
+      "path": "agents/workflow-audit.md"
+    },
+    {
+      "id": "agents/working-instructions",
+      "title": "Lean agent working instructions",
+      "category": "agents",
+      "mode": "standing",
+      "cost": "low",
+      "scope": "one coding task",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "need standing coding instructions",
+        "report design decisions or visual progress",
+        "over-engineered fixes"
+      ],
+      "keywords": [
+        "standing instructions",
+        "working instructions",
+        "write agents.md",
+        "coding guidelines",
+        "report decisions",
+        "visual progress",
+        "screenshots of progress",
+        "over-engineering",
+        "overengineering",
+        "over-engineered",
+        "bloated patches",
+        "bloated diffs",
+        "minimal change"
+      ],
+      "summary": "Guide day-to-day coding work with a short instruction set.",
+      "path": "agents/working-instructions.md"
+    },
+    {
+      "id": "ops/agent-environment-audit",
+      "title": "Audit an agent development environment",
+      "category": "ops",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "one authorized environment",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "agent development environment has accumulated clutter or exposed credentials"
+      ],
+      "keywords": [
+        "agent environment",
+        "development environment audit",
+        "stale worktrees",
+        "old worktrees",
+        "unused mcp",
+        "leftover processes",
+        "exposed credentials"
+      ],
+      "summary": "Inventory an authorized development environment and propose safe cleanup and credential handling.",
+      "path": "ops/agent-environment-audit.md"
+    },
+    {
+      "id": "ops/ci-failures",
+      "title": "Diagnose CI failures from webhooks",
+      "category": "ops",
+      "mode": "gated",
+      "cost": "low",
+      "scope": "one workflow or run",
+      "stacks": [
+        "github"
+      ],
+      "symptoms": [
+        "CI failed on main",
+        "need CI failure alerts"
+      ],
+      "keywords": [
+        "ci failed",
+        "ci failure",
+        "ci is red",
+        "main is red",
+        "build failed",
+        "failed build",
+        "webhook",
+        "ci alerts",
+        "failing ci"
+      ],
+      "summary": "Prepare event-driven CI failure alerts and diagnose failures.",
+      "path": "ops/ci-failures.md"
+    },
+    {
+      "id": "ops/network-access",
+      "title": "Audit network access defensively",
+      "category": "ops",
+      "mode": "read-only",
+      "cost": "low",
+      "scope": "one access policy",
+      "stacks": [
+        "tailscale",
+        "network"
+      ],
+      "symptoms": [
+        "network access may be too broad"
+      ],
+      "keywords": [
+        "tailscale",
+        "acl",
+        "acls",
+        "network access",
+        "least privilege",
+        "firewall",
+        "subnet",
+        "access policy",
+        "device enrollment",
+        "tailnet lock",
+        "device approval"
+      ],
+      "summary": "Review an authorized network policy and propose least-privilege access.",
+      "path": "ops/network-access.md"
+    },
+    {
+      "id": "ops/triage",
+      "title": "Triage stale issues and pull requests",
+      "category": "ops",
+      "mode": "gated",
+      "cost": "medium",
+      "scope": "up to 100 issues and PRs",
+      "stacks": [
+        "github"
+      ],
+      "symptoms": [
+        "backlog of stale issues and pull requests"
+      ],
+      "keywords": [
+        "issues",
+        "pull requests",
+        "prs",
+        "stale issues",
+        "triage",
+        "backlog",
+        "close issues"
+      ],
+      "summary": "Propose safe closures for issues and pull requests without losing important work.",
+      "path": "ops/triage.md"
+    },
+    {
+      "id": "research-and-design/design",
+      "title": "Design and build web interfaces",
+      "category": "research-and-design",
+      "mode": "local-edit",
+      "cost": "medium",
+      "scope": "one screen or frontend feature; up to 3 options",
+      "stacks": [
+        "frontend"
+      ],
+      "symptoms": [
+        "design, build, or review a UI",
+        "write or modernize HTML, CSS, or client-side JS",
+        "custom T3 frontend"
+      ],
+      "keywords": [
+        "design",
+        "ui",
+        "ux",
+        "mockup",
+        "mockups",
+        "visual",
+        "layout",
+        "frontend alternatives",
+        "custom t3 frontend",
+        "redesign",
+        "interaction review",
+        "keyboard accessibility",
+        "ui review",
+        "landing page",
+        "html",
+        "css",
+        "client-side js",
+        "client-side javascript",
+        "web platform",
+        "modern web guidance",
+        "hallmark",
+        "impeccable"
+      ],
+      "summary": "Design, build, or review restrained interfaces using live design and web-platform guidance.",
+      "path": "research-and-design/design.md"
+    },
+    {
+      "id": "research-and-design/evaluate-technology",
+      "title": "Evaluate a technology against a real problem",
+      "category": "research-and-design",
+      "mode": "gated",
+      "cost": "medium",
+      "scope": "one technology; one problem",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "considering adopting a library, framework, or tool"
+      ],
+      "keywords": [
+        "evaluate technology",
+        "evaluate this library",
+        "evaluate a library",
+        "evaluate framework",
+        "should we adopt",
+        "should we use",
+        "proof of concept",
+        "new dependency",
+        "adopt this"
+      ],
+      "summary": "Test a proposed technology on a real repository problem and recommend adopting, rejecting, or deferring it.",
+      "path": "research-and-design/evaluate-technology.md"
+    },
+    {
+      "id": "research-and-design/explain-system",
+      "title": "Explain a subsystem",
+      "category": "research-and-design",
+      "mode": "gated",
+      "cost": "low",
+      "scope": "one subsystem",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "need an explanation of how a subsystem works"
+      ],
+      "keywords": [
+        "explain system",
+        "explain this system",
+        "explain this subsystem",
+        "explain how",
+        "walk me through",
+        "diagram this",
+        "explain the code",
+        "interactive illustration"
+      ],
+      "summary": "Explain one subsystem with a concise, source-linked description and a diagram.",
+      "path": "research-and-design/explain-system.md"
+    },
+    {
+      "id": "research-and-design/research",
+      "title": "Research a technical problem",
+      "category": "research-and-design",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "up to 8 searches",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "hard technical question needs evidence"
+      ],
+      "keywords": [
+        "research",
+        "investigate",
+        "compare libraries",
+        "which library",
+        "literature",
+        "papers",
+        "tradeoffs between",
+        "evaluate options"
+      ],
+      "summary": "Synthesize evidence on a hard problem and propose a decisive experiment.",
+      "path": "research-and-design/research.md"
+    }
+  ]
+}
