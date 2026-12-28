@@ -408,6 +408,39 @@
       "path": "agents/curate-prompts.md"
     },
     {
+      "id": "agents/decision-framework",
+      "title": "Capture and test project decision guidance",
+      "category": "agents",
+      "mode": "gated",
+      "cost": "medium",
+      "scope": "one project; up to 100 commits",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "agents need to make decisions like the maintainers",
+        "define project goals",
+        "test whether agents share our judgment"
+      ],
+      "keywords": [
+        "decision framework",
+        "decision principles",
+        "design principles",
+        "project principles",
+        "project goals",
+        "north star",
+        "north-star",
+        "success metrics",
+        "calibrate decisions",
+        "calibrate agent judgment",
+        "held-out decisions",
+        "held out decisions",
+        "autonomous decisions"
+      ],
+      "summary": "Derive project principles and success metrics, and test them against past decisions.",
+      "path": "agents/decision-framework.md"
+    },
+    {
       "id": "agents/evals-from-history",
       "title": "Build agent evals from past failures",
       "category": "agents",
@@ -758,7 +791,8 @@
         "any"
       ],
       "symptoms": [
-        "hard technical question needs evidence"
+        "hard technical question needs evidence",
+        "decide whether to build a new feature"
       ],
       "keywords": [
         "research",
@@ -768,7 +802,13 @@
         "literature",
         "papers",
         "tradeoffs between",
-        "evaluate options"
+        "evaluate options",
+        "should we build",
+        "evaluate this feature",
+        "evaluate this idea",
+        "new feature idea",
+        "validate this idea",
+        "empirical research"
       ],
       "summary": "Synthesize evidence on a hard problem and propose a decisive experiment.",
       "path": "research-and-design/research.md"

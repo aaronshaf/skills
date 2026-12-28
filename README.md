@@ -20,6 +20,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | pull request or diff needs a pre-merge risk review | [review/merge-risk.md](review/merge-risk.md) | read-only | low; one diff or pull request |
 | invalid states or race conditions; partial failures or unsafe deploys; silent errors or conflicting data | [review/reliability.md](review/reliability.md) | read-only | medium; one lens; up to 5 flows |
 | add or merge prompts; audit unused skills | [agents/curate-prompts.md](agents/curate-prompts.md) | local edits; audit = read-only | low; up to 20 prompts or skills |
+| agents need to make decisions like the maintainers; define project goals; test whether agents share our judgment | [agents/decision-framework.md](agents/decision-framework.md) | read-only or draft; actions gated | medium; one project; up to 100 commits |
 | agents repeatedly fail the same task | [agents/evals-from-history.md](agents/evals-from-history.md) | local drafts; further action gated | high; 3–5 eval cases |
 | user wants work delegated to multiple agents | [agents/orchestrator.md](agents/orchestrator.md) | delegated local edits | high; up to 3 workers |
 | agent instructions and skills are duplicated across repositories | [agents/shared-agent-home.md](agents/shared-agent-home.md) | read-only | medium; up to 10 named repos |
@@ -32,7 +33,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | design, build, or review a UI; write or modernize HTML, CSS, or client-side JS; custom T3 frontend | [research-and-design/design.md](research-and-design/design.md) | local drafts; further action gated | medium; one screen or frontend feature; up to 3 options |
 | considering adopting a library, framework, or tool | [research-and-design/evaluate-technology.md](research-and-design/evaluate-technology.md) | read-only or draft; actions gated | medium; one technology; one problem |
 | need an explanation of how a subsystem works | [research-and-design/explain-system.md](research-and-design/explain-system.md) | read-only or draft; actions gated | low; one subsystem |
-| hard technical question needs evidence | [research-and-design/research.md](research-and-design/research.md) | read-only | medium; up to 8 searches |
+| hard technical question needs evidence; decide whether to build a new feature | [research-and-design/research.md](research-and-design/research.md) | read-only | medium; up to 8 searches |
 <!-- generated:router:end -->
 
 ## Use from another repository

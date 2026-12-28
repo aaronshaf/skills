@@ -65,6 +65,10 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 - Sources: [@Bentist](https://x.com/Bentist/status/2136316126522933457), [@cathrynlavery](https://x.com/cathrynlavery/status/2137032097261068473), [@wagslane](https://x.com/wagslane/status/2118146512349978783), [@housecor](https://x.com/housecor/status/2123757037985124469)
 
+### [agents/decision-framework.md](agents/decision-framework.md): Capture and test project decision guidance
+
+- Sources: [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413)
+
 ### [agents/evals-from-history.md](agents/evals-from-history.md): Build agent evals from past failures
 
 - Sources: [@theo](https://x.com/theo/status/2136193760891724100)
@@ -120,7 +124,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [research-and-design/research.md](research-and-design/research.md): Research a technical problem
 
-- Sources: [@kitlangton](https://x.com/kitlangton/status/2137251262165111275), [@GuillaumeBardet](https://x.com/GuillaumeBardet/status/2118657239217041552)
+- Sources: [@kitlangton](https://x.com/kitlangton/status/2137251262165111275), [@GuillaumeBardet](https://x.com/GuillaumeBardet/status/2118657239217041552), [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413)
 
 ## Notes
 

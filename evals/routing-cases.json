@@ -178,5 +178,21 @@
   {
     "query": "Find the bottleneck causing high latency",
     "expected": "improve/speed"
+  },
+  {
+    "query": "Extract decision principles from our recent commits and pull requests",
+    "expected": "agents/decision-framework"
+  },
+  {
+    "query": "Define project goals with a north-star metric and baseline measurements",
+    "expected": "agents/decision-framework"
+  },
+  {
+    "query": "Calibrate agent judgment using held-out decisions from our history",
+    "expected": "agents/decision-framework"
+  },
+  {
+    "query": "Should we build this new feature? Check it against our project goals",
+    "expected": "research-and-design/research"
   }
 ]
