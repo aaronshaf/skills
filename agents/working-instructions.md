@@ -13,7 +13,7 @@ summary: "Guide day-to-day coding work with a short instruction set."
 
 # Lean agent working instructions
 
-Use the core block below as `AGENTS.md` guidance. Add either optional block only when wanted. When merging into an existing file, preserve project-specific rules and leave the merge local and uncommitted.
+Use the core block below as `AGENTS.md` guidance. Add the optional blocks only when wanted. When merging into an existing file, preserve project-specific rules and leave the merge local and uncommitted.
 
 ## Core
 
@@ -23,14 +23,11 @@ Use the core block below as `AGENTS.md` guidance. Add either optional block only
 - Before changing code, decide what observable evidence proves the task is done. Treat any given spec as the definition of done and stop when it is met. Verify by running the relevant checks and exercising the changed behavior; report actual results and anything unverified.
 - Work alone unless parallel work is requested. Preserve others' work. Keep changes local and uncommitted unless I ask for a commit.
 - Get my approval before spending money, acting outside this machine, doing anything destructive, or changing a public API, authentication, permissions, or a migration.
+- As you write the code, note each choice about taste, design, or APIs that neither my request nor existing project guidance settled. In your final report, give each choice and the viable alternatives you weighed, so I can quickly correct any default. Flag recurring preferences as candidates for project principles ([decision framework](decision-framework.md)). Ask before acting if a decision is hard to reverse or changes my intent.
 - Keep status updates to one or two short sentences. Finish with the result, evidence, and remaining decisions; mention unrelated ideas there instead of creating follow-up tasks.
 
 ## Optional: unattended work
 Agree on allowed verification methods before starting. Don't affect physical devices, audio, cameras, personal accounts, or other people without explicit approval; use simulated or isolated checks instead.
-
-## Optional: report unspecified decisions
-
-Track consequential design or behavior decisions that the request didn't specify. At the end, list each choice, the reason, and the alternatives considered. Ask before acting if a decision is hard to reverse or changes the user's intent.
 
 ## Optional: visual progress
 
