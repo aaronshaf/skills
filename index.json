@@ -565,7 +565,13 @@
         "subagents",
         "multiple agents",
         "parallel agents",
-        "coordinate agents"
+        "coordinate agents",
+        "swarm",
+        "swarm architecture",
+        "talk to each other",
+        "communicate with each other",
+        "peer-to-peer agents",
+        "dynamic workflows"
       ],
       "summary": "Delegate a task to workers and return concise summaries and decisions.",
       "path": "agents/orchestrator.md"

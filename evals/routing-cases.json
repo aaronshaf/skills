@@ -254,5 +254,13 @@
   {
     "query": "Run mutation testing to see which faults our tests miss",
     "expected": "improve/tests"
+  },
+  {
+    "query": "Which swarm architecture should I use?",
+    "expected": "agents/orchestrator"
+  },
+  {
+    "query": "Should my subagents talk to each other?",
+    "expected": "agents/orchestrator"
   }
 ]
