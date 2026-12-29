@@ -7,7 +7,7 @@ cost: "medium"
 scope: "one screen or frontend feature; up to 3 options"
 stacks: ["frontend"]
 symptoms: ["design, build, or review a UI", "write or modernize HTML, CSS, or client-side JS", "custom T3 frontend"]
-keywords: ["design", "ui", "ux", "mockup", "mockups", "visual", "layout", "frontend alternatives", "custom t3 frontend", "redesign", "interaction review", "keyboard accessibility", "ui review", "landing page", "html", "css", "client-side js", "client-side javascript", "web platform", "modern web guidance", "hallmark", "impeccable"]
+keywords: ["design", "ui", "ux", "mockup", "mockups", "visual", "layout", "frontend alternatives", "custom t3 frontend", "redesign", "progressive disclosure", "interaction review", "keyboard accessibility", "ui review", "landing page", "html", "css", "client-side js", "client-side javascript", "web platform", "modern web guidance", "hallmark", "impeccable"]
 summary: "Design, build, or review restrained interfaces using live design and web-platform guidance."
 ---
 
@@ -19,6 +19,8 @@ summary: "Design, build, or review restrained interfaces using live design and w
 ## Precedence and defaults
 
 My explicit instructions win. These visual defaults override every external design reference: keep it minimalist, with neutral colors, at most one muted accent, clear hierarchy, consistent spacing, generous whitespace, small quiet controls, and short plain copy. No saturated colors, pill chips, or uppercase tracked labels; stack wide tables on mobile or use short rows. Design mobile first, with accessible contrast and visible focus. When choosing a font, consider [Goeist](https://github.com/shadcn-labs/goeist-font) and check its font files and license before use.
+
+**Hierarchy and copy:** Rank content by what the main task requires. Lead with the key value, status, or action, followed by the remaining content in descending order of importance. Start with a summary; show finer detail only after the user expands an item or opens a deeper view, and repeat this ordering at each level. Remove duplicated containers and decorative elements to fit more useful content, while keeping the spacing and whitespace above. Audit every piece of text by asking whether removing it would change a choice or hinder a task; if not, delete it. Use self-explanatory headings and labels without accompanying descriptions, unless a format, constraint, or consequence would otherwise be unclear. Offer optional background facts in tooltips attached to the item they describe, usable with pointer, keyboard focus, and touch. Keep errors, warnings, and anything required for the task directly visible.
 
 ## Consult upstream
 

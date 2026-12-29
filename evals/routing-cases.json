@@ -214,5 +214,9 @@
   {
     "query": "Find and prune noisy tests that rarely catch real bugs",
     "expected": "improve/tests"
+  },
+  {
+    "query": "This dashboard is cluttered; trim the headings and add progressive disclosure",
+    "expected": "research-and-design/design"
   }
 ]
