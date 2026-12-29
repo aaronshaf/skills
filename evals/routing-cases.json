@@ -230,5 +230,13 @@
   {
     "query": "Use affected tests and test sharding to shorten our test runs",
     "expected": "improve/tests"
+  },
+  {
+    "query": "Run a premortem on this plan and set kill criteria before we commit",
+    "expected": "agents/decision-framework"
+  },
+  {
+    "query": "Help me decide between these two approaches; is this a reversible decision?",
+    "expected": "agents/decision-framework"
   }
 ]

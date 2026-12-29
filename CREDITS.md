@@ -65,9 +65,10 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 - Sources: [@Bentist](https://x.com/Bentist/status/2136316126522933457), [@cathrynlavery](https://x.com/cathrynlavery/status/2137032097261068473), [@wagslane](https://x.com/wagslane/status/2118146512349978783), [@housecor](https://x.com/housecor/status/2123757037985124469)
 
-### [agents/decision-framework.md](agents/decision-framework.md): Capture and test project decision guidance
+### [agents/decision-framework.md](agents/decision-framework.md): Capture, test, and apply project decision guidance
 
 - Sources: [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413)
+- The `decide` mode draws on Zephyr ([@Zephyr_hg](https://x.com/Zephyr_hg/status/2137808876317897048)), "the art of deciding": framing the decision, matching deliberation to reversibility, opportunity cost, second-order effects, premortems, weighing criteria, inversion, recording predictions before the outcome, and kill criteria. Ole Lehmann ([@itsolelehmann](https://x.com/itsolelehmann/status/2071879321535619222)) informed the premortem framing and its synthesis of likely and dangerous failures. [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) informed skipping ceremony for small reversible choices and turning failure paths into stop checks. The [37signals decisions skill](https://github.com/c-sonnier/37signals-decisions-skill) informed asking whether a decision is needed at all and applying only the checks that matter.
 
 ### [agents/evals-from-history.md](agents/evals-from-history.md): Build agent evals from past failures
 

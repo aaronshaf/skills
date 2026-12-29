@@ -20,7 +20,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | pull request or diff needs a pre-merge risk review; GitHub Actions workflows need a security review | [review/merge-risk.md](review/merge-risk.md) | read-only | low; one diff or pull request |
 | invalid states or race conditions; partial failures or unsafe deploys; silent errors or conflicting data | [review/reliability.md](review/reliability.md) | read-only | medium; one lens; up to 5 flows |
 | add or merge prompts; audit unused skills | [agents/curate-prompts.md](agents/curate-prompts.md) | local edits; audit = read-only | low; up to 20 prompts or skills |
-| agents need to make decisions like the maintainers; define project goals; test whether agents share our judgment | [agents/decision-framework.md](agents/decision-framework.md) | read-only or draft; actions gated | medium; one project; up to 100 commits |
+| agents need to make decisions like the maintainers; define project goals; test whether agents share our judgment; help decide between options; stress-test a plan before committing | [agents/decision-framework.md](agents/decision-framework.md) | read-only or draft; actions gated | medium; one project; up to 100 commits |
 | agents repeatedly fail the same task | [agents/evals-from-history.md](agents/evals-from-history.md) | local drafts; further action gated | high; 3–5 eval cases |
 | user wants work delegated to multiple agents | [agents/orchestrator.md](agents/orchestrator.md) | delegated local edits | high; up to 3 workers |
 | agent instructions and skills are duplicated across repositories | [agents/shared-agent-home.md](agents/shared-agent-home.md) | read-only | medium; up to 10 named repos |

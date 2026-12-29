@@ -1,23 +1,23 @@
 ---
 id: "agents/decision-framework"
-title: "Capture and test project decision guidance"
+title: "Capture, test, and apply project decision guidance"
 category: "agents"
 mode: "gated"
 cost: "medium"
 scope: "one project; up to 100 commits"
 stacks: ["any"]
-symptoms: ["agents need to make decisions like the maintainers", "define project goals", "test whether agents share our judgment"]
-keywords: ["decision framework", "decision principles", "design principles", "project principles", "project goals", "north star", "north-star", "success metrics", "calibrate decisions", "calibrate agent judgment", "held-out decisions", "held out decisions", "autonomous decisions"]
-summary: "Derive project principles and success metrics, and test them against past decisions."
+symptoms: ["agents need to make decisions like the maintainers", "define project goals", "test whether agents share our judgment", "help decide between options", "stress-test a plan before committing"]
+keywords: ["decision framework", "decision principles", "design principles", "project principles", "project goals", "north star", "north-star", "success metrics", "calibrate decisions", "calibrate agent judgment", "held-out decisions", "held out decisions", "autonomous decisions", "premortem", "pre-mortem", "reversible decision", "irreversible decision", "one-way door", "two-way door", "decision journal", "kill criteria", "opportunity cost", "second-order effects", "tradeoff analysis", "decision record", "ADR"]
+summary: "Derive project principles and success metrics, test them against past decisions, or work through one consequential choice."
 ---
 
-# Capture and test project decision guidance
+# Capture, test, and apply project decision guidance
 
 - Target: `{{target}}` — default: current repo
-- Mode: `{{mode}}` — `principles`, `goals`, or `calibrate`; several may be combined in that order. Infer from my request; otherwise use `principles`
+- Mode: `{{mode}}` — `principles`, `goals`, `calibrate`, or `decide`; the first three may be combined in that order. Infer from my request; otherwise use `principles`
 - Action: `{{action}}` — `audit` (default, read-only) or `apply` only when I explicitly request edits
 
-Locate existing principle and goal documents, including relevant sections of agent instructions. Reuse them; otherwise propose `docs/principles.md` and `docs/goals.md`. Audit existing content for gaps, contradictions, and stale evidence before drafting additions. Return drafts without changing files unless applying. When applying, write only the selected documents and add a link from the existing agent instructions if they don't already point to them. If mode is `audit`, infer the mode from my request and remain read-only.
+For `decide`, skip to that section. Otherwise, locate existing principle and goal documents, including relevant sections of agent instructions. Reuse them; otherwise propose `docs/principles.md` and `docs/goals.md`. Audit existing content for gaps, contradictions, and stale evidence before drafting additions. Return drafts without changing files unless applying. When applying, write only the selected documents and add a link from the existing agent instructions if they don't already point to them. If mode is `audit`, infer the mode from my request and remain read-only.
 
 When combining modes, reserve the calibration cases before drafting anything from history.
 
@@ -40,6 +40,17 @@ When combining modes, reserve the calibration cases before drafting anything fro
 3. Compare its answers with the actual decisions and report the agreement count. For each disagreement, identify the missing, ambiguous, or conflicting guidance and propose the smallest general revision. If the historical choice was later reversed or now seems wrong, flag it for me instead of encoding it.
 4. If no isolated fresh context is available, return the prepared cases and stop; don't present your own answers as an independent test. A small sample is only a signal, so keep the maintainer involved in consequential decisions.
 
+## decide
+
+Work through one choice, such as an approach, dependency, design, or plan. Spend effort in proportion to the stakes, and skip any check that cannot change the outcome. Return the recommendation and record without changing files unless applying.
+
+1. **Frame it.** State in one sentence what is being decided and what a good outcome looks like. List the real options, including doing nothing, deferring, and a smaller or staged version. Drop options that break a hard constraint. If no option would change anything meaningful, say that no decision is needed.
+2. **Triage by reversibility.** Ask how costly the choice would be to undo, who depends on it, and how wide its effects reach. A cheap-to-undo, narrow choice should be made quickly and checked afterward. A costly or impossible-to-undo choice, or one with wide effects even if technically reversible, gets the checks below. Where possible, reshape a hard-to-undo choice into a staged or reversible step, such as a prototype, a flag, or a limited rollout. Ask before acting if a decision is hard to reverse or changes my intent.
+3. **Weigh the options.** Compare them against the project's principles and goals when those exist. For each serious option, name the best alternative it gives up. Trace effects beyond the immediate result, including later consequences, incentives, and new decisions it creates or removes. If criteria conflict, state which matter more and why; score options only when that would change the ranking.
+4. **Challenge the leading option.** Assume it has already failed at a later date and list the few most plausible reasons, including the assumption it depends on most. Give each a mitigation or an early warning sign. Build the strongest case for a competing option, and ask what would have to be true for the leading option to be wrong.
+5. **Recommend and record.** Give the recommendation, the main reason, and a confidence level, separating evidence from assumptions. Before acting, and before the outcome is known, write a short record: the decision, the alternatives rejected and why, the expected result, the observation that would show it was wrong, the condition under which to stop or reverse it, and a review date. If the project keeps decision records, draft it there as proposed until I accept it; otherwise include it in the report.
+6. **Review.** At the review date, compare the outcome with the recorded expectation and stopping condition. Judge the quality of the reasoning separately from luck. Suggest updating the principles or goals only when the lesson applies beyond this choice.
+
 To judge a proposed feature against this guidance, use [evaluating a new idea](../research-and-design/research.md#evaluating-a-new-idea).
 
 ## Rules
@@ -54,4 +65,4 @@ To judge a proposed feature against this guidance, use [evaluating a new idea](.
 
 When auditing existing guidance, merge and deduplicate findings into one list (max 10), ranked by **severity** (critical/high/medium/low). Include **file** (path + line/symbol), **evidence**, **suggested_fix**, and **follow_up_prompt** (id or none). See [findings schema](../schemas/findings.md). Include proposed new content or calibration results as a short accompanying note.
 
-Sources: [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413)
+Sources: [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413), [@Zephyr_hg](https://x.com/Zephyr_hg/status/2137808876317897048), [@itsolelehmann](https://x.com/itsolelehmann/status/2071879321535619222), [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills), [37signals decisions skill](https://github.com/c-sonnier/37signals-decisions-skill)

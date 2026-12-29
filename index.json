@@ -448,7 +448,7 @@
     },
     {
       "id": "agents/decision-framework",
-      "title": "Capture and test project decision guidance",
+      "title": "Capture, test, and apply project decision guidance",
       "category": "agents",
       "mode": "gated",
       "cost": "medium",
@@ -459,7 +459,9 @@
       "symptoms": [
         "agents need to make decisions like the maintainers",
         "define project goals",
-        "test whether agents share our judgment"
+        "test whether agents share our judgment",
+        "help decide between options",
+        "stress-test a plan before committing"
       ],
       "keywords": [
         "decision framework",
@@ -474,9 +476,22 @@
         "calibrate agent judgment",
         "held-out decisions",
         "held out decisions",
-        "autonomous decisions"
+        "autonomous decisions",
+        "premortem",
+        "pre-mortem",
+        "reversible decision",
+        "irreversible decision",
+        "one-way door",
+        "two-way door",
+        "decision journal",
+        "kill criteria",
+        "opportunity cost",
+        "second-order effects",
+        "tradeoff analysis",
+        "decision record",
+        "ADR"
       ],
-      "summary": "Derive project principles and success metrics, and test them against past decisions.",
+      "summary": "Derive project principles and success metrics, test them against past decisions, or work through one consequential choice.",
       "path": "agents/decision-framework.md"
     },
     {
