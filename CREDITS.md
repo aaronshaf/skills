@@ -12,7 +12,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [improve/cost.md](improve/cost.md): Reduce resource use
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193763924226372), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@seaplo_](https://x.com/seaplo_/status/2132901574573691219), [@janwilmake](https://x.com/janwilmake/status/2105944817884709178)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193763924226372), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@seaplo_](https://x.com/seaplo_/status/2132901574573691219), [@janwilmake](https://x.com/janwilmake/status/2105944817884709178), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
 
 ### [improve/guardrails.md](improve/guardrails.md): Enforce agent rules and check documentation
 
@@ -29,12 +29,12 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [improve/speed.md](improve/speed.md): Speed up runtime, builds, or CI
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949)
 - Idea: Eliyahu M. Goldratt's Theory of Constraints: a system's throughput is limited by its single biggest bottleneck, so relieve that bottleneck first and then remeasure.
 
 ### [improve/tests.md](improve/tests.md): Improve or prune tests
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
 
 ## Review
 
@@ -87,7 +87,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [agents/working-instructions.md](agents/working-instructions.md): Lean agent working instructions
 
-- Sources: [@trq212](https://x.com/trq212/status/2136923689232855137), [@vineerpasam](https://x.com/vineerpasam/status/2137157569718468858), [@andrestaltz](https://x.com/andrestaltz/status/2133117186608865570), [@poteto](https://x.com/poteto/status/2127183911050690606), [@thorstenball](https://x.com/thorstenball/status/2127762675665113136), [@poteto](https://x.com/poteto/status/2104744961904394699), [@mattpocockuk](https://x.com/mattpocockuk/status/2115023694942662985), [@mitsuhiko](https://x.com/mitsuhiko/status/2123178624933339423), [@nateberkopec](https://x.com/nateberkopec/status/2121392732258341151), [Amazon minimal-change study](https://arxiv.org/abs/2612.04613)
+- Sources: [@trq212](https://x.com/trq212/status/2136923689232855137), [@vineerpasam](https://x.com/vineerpasam/status/2137157569718468858), [@andrestaltz](https://x.com/andrestaltz/status/2133117186608865570), [@poteto](https://x.com/poteto/status/2127183911050690606), [@thorstenball](https://x.com/thorstenball/status/2127762675665113136), [@poteto](https://x.com/poteto/status/2104744961904394699), [@mattpocockuk](https://x.com/mattpocockuk/status/2115023694942662985), [@mitsuhiko](https://x.com/mitsuhiko/status/2123178624933339423), [@nateberkopec](https://x.com/nateberkopec/status/2121392732258341151), [Amazon minimal-change study](https://arxiv.org/abs/2612.04613), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
 
 ## Ops
 
@@ -132,3 +132,4 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 - The [Amazon minimal-change study](https://arxiv.org/abs/2612.04613) (Desai, Wu, and Sengamedu, "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It", accepted at the AAAI-27 Workshop on Agentic Software Engineering) informed the minimal-change rule in [agents/working-instructions.md](agents/working-instructions.md).
 - @theo's prompt series on speeding up and auditing agent workflows informed several prompts across `improve/`, `agents/`, and `ops/`.
 - [@simplifyinAI](https://x.com/simplifyinAI/status/2135745833790562581) inspired moving recurring agent mistakes from prose rules into enforced checks, used in [improve/guardrails.md](improve/guardrails.md).
+- Nacho Iacovino ([@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)) inspired the CI, test-pruning, and API-usage guidance in [improve/speed.md](improve/speed.md), [improve/cost.md](improve/cost.md), and [improve/tests.md](improve/tests.md). [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949) shared guidance on concurrent GitHub Actions steps.

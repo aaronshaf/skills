@@ -97,7 +97,13 @@
         "spend",
         "bundle size",
         "ci minutes",
-        "ci cost"
+        "ci cost",
+        "ci bill",
+        "ci billing",
+        "wasted ci",
+        "github api rate limit",
+        "github api rate limits",
+        "unnecessary ci checks"
       ],
       "summary": "Reduce the resources needed to complete the same action.",
       "path": "improve/cost.md"
@@ -200,7 +206,13 @@
         "parallelize requests",
         "bottleneck",
         "bottlenecks",
-        "theory of constraints"
+        "theory of constraints",
+        "optimize ci",
+        "optimize our ci",
+        "ci optimization",
+        "parallel steps",
+        "slow github actions",
+        "post-merge checks"
       ],
       "summary": "Make the same work finish faster.",
       "path": "improve/speed.md"
@@ -229,7 +241,9 @@
         "coverage",
         "mutation testing",
         "exploratory testing",
-        "monkey testing"
+        "monkey testing",
+        "noisy tests",
+        "noisy e2e tests"
       ],
       "summary": "Make tests catch more real faults, or remove tests that provide no protection.",
       "path": "improve/tests.md"

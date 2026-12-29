@@ -7,7 +7,7 @@ cost: "medium"
 scope: "one operation"
 stacks: ["any"]
 symptoms: ["slow runtime, builds, or CI", "slow JavaScript tooling"]
-keywords: ["slow", "latency", "performance", "faster", "speed up", "startup time", "build time", "ci takes", "sequential awaits", "parallelize requests", "bottleneck", "bottlenecks", "theory of constraints"]
+keywords: ["slow", "latency", "performance", "faster", "speed up", "startup time", "build time", "ci takes", "sequential awaits", "parallelize requests", "bottleneck", "bottlenecks", "theory of constraints", "optimize ci", "optimize our ci", "ci optimization", "parallel steps", "slow github actions", "post-merge checks"]
 summary: "Make the same work finish faster."
 ---
 
@@ -23,7 +23,10 @@ summary: "Make the same work finish faster."
 
 ## Optional focus areas
 
-- **CI:** rely on job summaries I supply, or on local runs. Follow the critical path, including queues; total worker time is cost, not elapsed time. Look for duplicate jobs, missing or stale caches, unnecessary setup, and independent jobs that can run in parallel. Preserve required checks. Estimate CI savings only from supplied data and label them.
+- **CI:** rely on job summaries I supply, or on local runs. Follow the critical path, including queues; total worker time is cost, not elapsed time. Look for duplicate jobs, missing or stale caches, unnecessary setup, and independent jobs that can run in parallel. Preserve required checks unless I approve a specific change. Estimate CI savings only from supplied data and label them. For triggers, CI billing, and API limits, see [cost](cost.md).
+  - **Caches:** share build outputs between jobs and developers through a remote build cache, and persist container image layers between CI runs. Base dependency caches on lockfiles and other inputs that affect what gets installed; editing something unrelated, such as a script in `package.json`, should reuse existing dependencies. Put rarely changing container steps before frequently changing ones. Confirm that a real dependency change still invalidates the cache, and keep untrusted PR runs from writing to shared caches.
+  - **Parallel steps:** GitHub Actions supports concurrent steps inside a single job (since June 2026). Group independent steps under `parallel`, or run one asynchronously with `background: true` and synchronize with `wait`, `wait-all`, or `cancel`. This is valid syntax; if a linter flags it, suspect an outdated linter. Separate steps that contend for the same files, ports, or scarce runner resources.
+  - **Deferred checks:** run on PRs only the checks affected by the change and its dependents. Move long-running checks that seldom fail to the integration branch after merge. If one fails there, bisect between the last passing commit and the failing one and propose a fix or revert; automate this only with my approval and a limit on retries. Require the complete suite to pass on a fixed release-candidate commit before shipping. Measure how often and how long the integration branch is broken, and restore a deferred check to PRs if it keeps that branch broken. Leave security and critical-flow checks on PRs.
 - **JavaScript tooling:** if the bottleneck is tooling, compare one targeted option: incremental or project-based type checking, faster linting or formatting, bundler or test-runner changes, or dependency upgrades. Check compatibility with existing plugins and supported runtimes. Get approval before installing replacements.
 
 - **Sequential async work:** find independent operations awaited one after another in a hot path. Run them concurrently with a bounded limit, preserving required ordering, error behavior, and rate limits.
@@ -54,4 +57,4 @@ For edits: result (or "No verified improvement"), files, reproducible before/aft
 
 Merge and deduplicate audit findings into one list (max 10), ranked by **severity** (critical/high/medium/low). Include **file** (path + line/symbol), **evidence**, **suggested_fix**, and **follow_up_prompt** (id or none). See [findings schema](../schemas/findings.md).
 
-Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412)
+Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949)

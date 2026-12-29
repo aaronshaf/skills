@@ -194,5 +194,25 @@
   {
     "query": "Should we build this new feature? Check it against our project goals",
     "expected": "research-and-design/research"
+  },
+  {
+    "query": "Optimize our CI pipeline",
+    "expected": "improve/speed"
+  },
+  {
+    "query": "Our GitHub Actions workflows are slow; can we use parallel steps?",
+    "expected": "improve/speed"
+  },
+  {
+    "query": "Cut our CI bill because short jobs waste minutes",
+    "expected": "improve/cost"
+  },
+  {
+    "query": "CI keeps hitting GitHub API rate limits",
+    "expected": "improve/cost"
+  },
+  {
+    "query": "Find and prune noisy tests that rarely catch real bugs",
+    "expected": "improve/tests"
   }
 ]

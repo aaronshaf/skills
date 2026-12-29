@@ -7,7 +7,7 @@ cost: "medium"
 scope: "one test area"
 stacks: ["any"]
 symptoms: ["weak, flaky, or redundant tests", "outdated API mocks"]
-keywords: ["flaky", "tests", "test suite", "mocks", "mock", "playwright", "coverage", "mutation testing", "exploratory testing", "monkey testing"]
+keywords: ["flaky", "tests", "test suite", "mocks", "mock", "playwright", "coverage", "mutation testing", "exploratory testing", "monkey testing", "noisy tests", "noisy e2e tests"]
 summary: "Make tests catch more real faults, or remove tests that provide no protection."
 ---
 
@@ -26,6 +26,7 @@ Pick one approach:
 
 - **Weak tests:** work in a scratch copy kept outside the working tree. Plant one realistic mistake at a time, for example reversing which side of a boundary is accepted. The test is useful only when an assertion catches that mistake; an exception thrown while the test is being prepared does not count. If the planted mistake goes unnoticed, strengthen the test and try again. For rules that should hold across many inputs, consider property-based tests.
 - **Prune tests:** candidates are tests whose assertions cannot fail, tests that only repeat a guarantee the type checker already enforces, tests of the framework rather than this project, tests that repeat another test, and tests that exist only to show a deleted feature is still gone. Before deleting any, list which tests catch which faults, and show that the tests or compiler checks left behind still catch every one of those faults. Keep tests that guard past regressions, tests for distinct environments, and checks that stop a forbidden dependency from coming back.
+- **Noisy tests:** use supplied CI history to compare each test's or suite's failure count and retry time with the number of distinct real defects it caught. Mark long-running, persistently noisy tests, particularly flaky end-to-end suites, for deletion. Apply the coverage check under **Prune tests**, and replace any uniquely protected important behavior with a smaller deterministic test before removing the original. Get approval before deleting a whole suite. Then update the target repo's `AGENTS.md`, if present, so future tests must cover a specific behavior or risk that existing checks miss.
 - **Type-safe API mocks:** put a small helper around Playwright `route.fulfill`, or the matching API in another test tool, so every mocked response is checked against the response type the application or API already declares. Avoid `any` and casts. When a mock fails that check, correct the mock, not the declared type; list separately any declared response type that looks wrong. Leave endpoints with no response type unchanged, and list them. Then run the type checker and the affected tests, and report how many mocks were wrong.
 - **Exploratory UI tests:** for a local web or terminal app, define invariants and explore generated action sequences with synthetic data, within a fixed time or step limit. Save and minimize failing traces into regression tests. Get approval before installing an explorer such as [Bombadil](https://github.com/antithesishq/bombadil).
 - **Flaky tests:** rerun only the tests you suspect, a small fixed number of times, once by themselves and once in a different order. Note the failure count, the number of attempts, and any random seed. Remove reliance on the clock, on state shared with other tests, or on execution order. A later run that happens to pass does not fix the flake.
@@ -52,4 +53,4 @@ For edits: result (or "No verified improvement"), files, reproducible before/aft
 
 Merge and deduplicate audit findings into one list (max 10), ranked by **severity** (critical/high/medium/low). Include **file** (path + line/symbol), **evidence**, **suggested_fix**, and **follow_up_prompt** (id or none). See [findings schema](../schemas/findings.md).
 
-Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474)
+Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
