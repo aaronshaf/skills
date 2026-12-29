@@ -246,5 +246,13 @@
   {
     "query": "Our agents wait on slow linting every turn",
     "expected": "improve/speed"
+  },
+  {
+    "query": "Use formal verification to prove this code correct",
+    "expected": "improve/tests"
+  },
+  {
+    "query": "Run mutation testing to see which faults our tests miss",
+    "expected": "improve/tests"
   }
 ]

@@ -252,6 +252,11 @@
       ],
       "keywords": [
         "flaky",
+        "formal verification",
+        "proof-driven development",
+        "prove this code correct",
+        "differential testing",
+        "differential tests",
         "tests",
         "test suite",
         "mocks",
