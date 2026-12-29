@@ -7,7 +7,7 @@ cost: "medium"
 scope: "one test area"
 stacks: ["any"]
 symptoms: ["weak, flaky, or redundant tests", "outdated API mocks"]
-keywords: ["flaky", "tests", "test suite", "mocks", "mock", "playwright", "coverage", "mutation testing", "exploratory testing", "monkey testing", "noisy tests", "noisy e2e tests"]
+keywords: ["flaky", "tests", "test suite", "mocks", "mock", "playwright", "coverage", "mutation testing", "exploratory testing", "monkey testing", "noisy tests", "noisy e2e tests", "affected tests", "shard tests", "test sharding", "shard the tests", "slow tests", "slow test suite"]
 summary: "Make tests catch more real faults, or remove tests that provide no protection."
 ---
 
@@ -31,6 +31,8 @@ Pick one approach:
 - **Exploratory UI tests:** for a local web or terminal app, define invariants and explore generated action sequences with synthetic data, within a fixed time or step limit. Save and minimize failing traces into regression tests. Get approval before installing an explorer such as [Bombadil](https://github.com/antithesishq/bombadil).
 - **Flaky tests:** rerun only the tests you suspect, a small fixed number of times, once by themselves and once in a different order. Note the failure count, the number of attempts, and any random seed. Remove reliance on the clock, on state shared with other tests, or on execution order. A later run that happens to pass does not fix the flake.
 - **Slow tests:** drop waits the test does not need and setup that is repeated without benefit, while keeping each test independent of the others. If most of the time is spent outside the tests themselves, report that as a build or CI problem.
+  - **Affected tests:** on PRs, use the dependency graph or recorded file usage to run tests that depend on the changed files, and always include new and previously failing tests. Fall back to the full suite if selection fails or an input, such as shared configuration, can't be classified; always run tests whose inputs are discovered at runtime. Keep regular full runs on the integration branch or release candidate (see [speed](speed.md)), and verify that a known relevant break is still selected and fails.
+  - **Sharding:** if a test job is still on the critical path, split it across a bounded number of runners and balance by recent measured durations. Each shard repeats setup, so compare elapsed time and total runner cost before adding more. Verify that every test, including new ones, runs in exactly one shard, and combine shard results and coverage into the existing required check without treating a missing or failed shard as passing.
 
 In a read-only audit, describe the faults you would plant instead of planting them. Otherwise delete your scratch copy. Run relevant tests on the final code and compare the same fault set before and after when pruning or strengthening tests.
 
@@ -53,4 +55,4 @@ For edits: result (or "No verified improvement"), files, reproducible before/aft
 
 Merge and deduplicate audit findings into one list (max 10), ranked by **severity** (critical/high/medium/low). Include **file** (path + line/symbol), **evidence**, **suggested_fix**, and **follow_up_prompt** (id or none). See [findings schema](../schemas/findings.md).
 
-Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
+Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)

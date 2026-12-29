@@ -103,7 +103,13 @@
         "wasted ci",
         "github api rate limit",
         "github api rate limits",
-        "unnecessary ci checks"
+        "unnecessary ci checks",
+        "cancel superseded",
+        "superseded runs",
+        "superseded pr runs",
+        "cancel-in-progress",
+        "per-second billing",
+        "adaptive runners"
       ],
       "summary": "Reduce the resources needed to complete the same action.",
       "path": "improve/cost.md"
@@ -212,7 +218,12 @@
         "ci optimization",
         "parallel steps",
         "slow github actions",
-        "post-merge checks"
+        "post-merge checks",
+        "agent ci audit",
+        "ci score",
+        "score ci",
+        "slow checkout",
+        "slow checkouts"
       ],
       "summary": "Make the same work finish faster.",
       "path": "improve/speed.md"
@@ -243,7 +254,13 @@
         "exploratory testing",
         "monkey testing",
         "noisy tests",
-        "noisy e2e tests"
+        "noisy e2e tests",
+        "affected tests",
+        "shard tests",
+        "test sharding",
+        "shard the tests",
+        "slow tests",
+        "slow test suite"
       ],
       "summary": "Make tests catch more real faults, or remove tests that provide no protection.",
       "path": "improve/tests.md"
@@ -345,7 +362,8 @@
         "any"
       ],
       "symptoms": [
-        "pull request or diff needs a pre-merge risk review"
+        "pull request or diff needs a pre-merge risk review",
+        "GitHub Actions workflows need a security review"
       ],
       "keywords": [
         "merge risk",
@@ -355,7 +373,14 @@
         "review this diff",
         "pre-merge",
         "blast radius",
-        "risk of merging"
+        "risk of merging",
+        "github actions security",
+        "ci security",
+        "workflow security",
+        "pull_request_target",
+        "unpinned actions",
+        "secure github actions",
+        "github actions workflows secure"
       ],
       "summary": "Assess one change before human review and suggest the cheapest ways to reduce risk.",
       "path": "review/merge-risk.md"

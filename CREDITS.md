@@ -12,7 +12,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [improve/cost.md](improve/cost.md): Reduce resource use
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193763924226372), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@seaplo_](https://x.com/seaplo_/status/2132901574573691219), [@janwilmake](https://x.com/janwilmake/status/2105944817884709178), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193763924226372), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@seaplo_](https://x.com/seaplo_/status/2132901574573691219), [@janwilmake](https://x.com/janwilmake/status/2105944817884709178), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
 
 ### [improve/guardrails.md](improve/guardrails.md): Enforce agent rules and check documentation
 
@@ -29,12 +29,12 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [improve/speed.md](improve/speed.md): Speed up runtime, builds, or CI
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
 - Idea: Eliyahu M. Goldratt's Theory of Constraints: a system's throughput is limited by its single biggest bottleneck, so relieve that bottleneck first and then remeasure.
 
 ### [improve/tests.md](improve/tests.md): Improve or prune tests
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
 
 ## Review
 
@@ -53,7 +53,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [review/merge-risk.md](review/merge-risk.md): Assess the risk of merging a change
 
-- Sources: [@zachlloydtweets](https://x.com/zachlloydtweets/status/2118808092066672933), [@BHolmesDev (Ben Holmes's post)](https://x.com/BHolmesDev/status/2118807366250721741)
+- Sources: [@zachlloydtweets](https://x.com/zachlloydtweets/status/2118808092066672933), [@BHolmesDev (Ben Holmes's post)](https://x.com/BHolmesDev/status/2118807366250721741), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
 
 ### [review/reliability.md](review/reliability.md): Audit reliability
 
@@ -134,3 +134,4 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 - @theo's prompt series on speeding up and auditing agent workflows informed several prompts across `improve/`, `agents/`, and `ops/`.
 - [@simplifyinAI](https://x.com/simplifyinAI/status/2135745833790562581) inspired moving recurring agent mistakes from prose rules into enforced checks, used in [improve/guardrails.md](improve/guardrails.md).
 - Nacho Iacovino ([@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)) inspired the CI, test-pruning, and API-usage guidance in [improve/speed.md](improve/speed.md), [improve/cost.md](improve/cost.md), and [improve/tests.md](improve/tests.md). [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949) shared guidance on concurrent GitHub Actions steps.
+- Yonas Beshawred ([@yonasbe](https://x.com/yonasbe/status/2135434669302620551)) and [StarSling](https://github.com/starslingdev/skills) inspired the CI cancellation, test selection and sharding, checkout, runner, automated audit, and workflow security guidance in [improve/speed.md](improve/speed.md), [improve/cost.md](improve/cost.md), [improve/tests.md](improve/tests.md), and [review/merge-risk.md](review/merge-risk.md). Optional upstream references: [StarSling CI playbooks](https://starsling.dev/ci-playbooks) and [StarSling skills](https://github.com/starslingdev/skills).

@@ -222,5 +222,13 @@
   {
     "query": "I'm building on Cloudflare Workers",
     "expected": "agents/working-instructions"
+  },
+  {
+    "query": "Scan our GitHub Actions workflows for CI security issues",
+    "expected": "review/merge-risk"
+  },
+  {
+    "query": "Use affected tests and test sharding to shorten our test runs",
+    "expected": "improve/tests"
   }
 ]
