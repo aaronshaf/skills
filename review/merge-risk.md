@@ -19,7 +19,7 @@ For a standalone CI security review, go directly to **GitHub Actions security**.
 
 1. **Scope:** does every edit serve the requested change? Flag unrelated edits and missing requirements.
 2. **Blast radius:** trace callers and affected users, especially for auth, permissions, billing, data migrations, and public APIs.
-3. **Verification:** which automated and end-to-end checks ran on this revision, what were their results, and what remains untested?
+3. **Verification:** which automated and end-to-end checks ran on this revision, what were their results, and what remains untested? For user-facing changes, look for screenshots or recordings showing the flow working, and note whether a QA pass on live staging is still needed after merge (see [tests](../improve/tests.md)).
 4. **Reversibility:** can the change be reverted safely, including data changes and periods when old and new versions coexist?
 5. **Observability:** which existing logs, metrics, or alerts would reveal a failure after release?
 
@@ -53,4 +53,4 @@ Don't edit, comment, approve, merge, or deploy.
 
 Merge and deduplicate audit findings into one list (max 10), ranked by **severity** (critical/high/medium/low). Include **file** (path + line/symbol), **evidence**, **suggested_fix**, and **follow_up_prompt** (id or none). See [findings schema](../schemas/findings.md).
 
-Sources: [@zachlloydtweets](https://x.com/zachlloydtweets/status/2118808092066672933), [Ben Holmes's post](https://x.com/BHolmesDev/status/2118807366250721741), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
+Sources: [@zachlloydtweets](https://x.com/zachlloydtweets/status/2118808092066672933), [Ben Holmes's post](https://x.com/BHolmesDev/status/2118807366250721741), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)

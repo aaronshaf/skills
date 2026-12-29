@@ -29,12 +29,12 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [improve/speed.md](improve/speed.md): Speed up runtime, builds, or CI
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)
 - Idea: Eliyahu M. Goldratt's Theory of Constraints: a system's throughput is limited by its single biggest bottleneck, so relieve that bottleneck first and then remeasure.
 
 ### [improve/tests.md](improve/tests.md): Improve or prune tests
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@kostyniuk00](https://x.com/kostyniuk00/status/2137524258267935171), [@theo](https://x.com/theo/status/2136193767246094538), [@carlsverre](https://x.com/carlsverre/status/2123834716893954474), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078), [@poteto](https://x.com/poteto/status/2090546476464451907), [Matt Pocock's /tdd skill](https://www.aihero.dev/skills-tdd)
 
 ## Review
 
@@ -49,15 +49,15 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [review/critical-flows.md](review/critical-flows.md): Protect a critical user flow
 
-- Sources: [@alexlavaee](https://x.com/alexlavaee/status/2129634002181177590), [@KingBootoshi](https://x.com/KingBootoshi/status/2129532783521616088), [@bcherny](https://x.com/bcherny/status/2136639215517786301), [@headinthebox](https://x.com/headinthebox/status/2123493461685047633)
+- Sources: [@alexlavaee](https://x.com/alexlavaee/status/2129634002181177590), [@KingBootoshi](https://x.com/KingBootoshi/status/2129532783521616088), [@bcherny](https://x.com/bcherny/status/2136639215517786301), [@headinthebox](https://x.com/headinthebox/status/2123493461685047633), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)
 
 ### [review/merge-risk.md](review/merge-risk.md): Assess the risk of merging a change
 
-- Sources: [@zachlloydtweets](https://x.com/zachlloydtweets/status/2118808092066672933), [@BHolmesDev (Ben Holmes's post)](https://x.com/BHolmesDev/status/2118807366250721741), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551)
+- Sources: [@zachlloydtweets](https://x.com/zachlloydtweets/status/2118808092066672933), [@BHolmesDev (Ben Holmes's post)](https://x.com/BHolmesDev/status/2118807366250721741), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)
 
 ### [review/reliability.md](review/reliability.md): Audit reliability
 
-- Sources: [@markomarinovic](https://x.com/markomarinovic/status/2136861596882231364)
+- Sources: [@markomarinovic](https://x.com/markomarinovic/status/2136861596882231364), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)
 
 ## Agents
 
@@ -136,3 +136,4 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 - [@simplifyinAI](https://x.com/simplifyinAI/status/2135745833790562581) inspired moving recurring agent mistakes from prose rules into enforced checks, used in [improve/guardrails.md](improve/guardrails.md).
 - Nacho Iacovino ([@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)) inspired the CI, test-pruning, and API-usage guidance in [improve/speed.md](improve/speed.md), [improve/cost.md](improve/cost.md), and [improve/tests.md](improve/tests.md). [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949) shared guidance on concurrent GitHub Actions steps.
 - Yonas Beshawred ([@yonasbe](https://x.com/yonasbe/status/2135434669302620551)) and [StarSling](https://github.com/starslingdev/skills) inspired the CI cancellation, test selection and sharding, checkout, runner, automated audit, and workflow security guidance in [improve/speed.md](improve/speed.md), [improve/cost.md](improve/cost.md), [improve/tests.md](improve/tests.md), and [review/merge-risk.md](review/merge-risk.md). Optional upstream references: [StarSling CI playbooks](https://starsling.dev/ci-playbooks) and [StarSling skills](https://github.com/starslingdev/skills).
+- Ben Holmes of Warp ([@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)) inspired the agent verification guidance in [improve/tests.md](improve/tests.md) and [improve/speed.md](improve/speed.md): pruning implementation-coupled tests, faster lint and test runs, computer-use QA, property-based testing, and model checking. [Lauren Tan](https://x.com/poteto/status/2090546476464451907) describes this kind of maintenance as gardening. [Matt Pocock's /tdd skill](https://www.aihero.dev/skills-tdd) is an optional upstream reference.

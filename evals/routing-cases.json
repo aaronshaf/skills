@@ -238,5 +238,13 @@
   {
     "query": "Help me decide between these two approaches; is this a reversible decision?",
     "expected": "agents/decision-framework"
+  },
+  {
+    "query": "Set up a QA agent to verify changes before merge and on staging",
+    "expected": "improve/tests"
+  },
+  {
+    "query": "Our agents wait on slow linting every turn",
+    "expected": "improve/speed"
   }
 ]

@@ -223,7 +223,15 @@
         "ci score",
         "score ci",
         "slow checkout",
-        "slow checkouts"
+        "slow checkouts",
+        "slow lint",
+        "slow linting",
+        "slow eslint",
+        "eslint cache",
+        "oxlint",
+        "biome",
+        "vitest",
+        "jest"
       ],
       "summary": "Make the same work finish faster.",
       "path": "improve/speed.md"
@@ -260,7 +268,20 @@
         "test sharding",
         "shard the tests",
         "slow tests",
-        "slow test suite"
+        "slow test suite",
+        "snapshot tests",
+        "garden tests",
+        "garden the test suite",
+        "prune tests",
+        "property-based testing",
+        "property-based tests",
+        "property testing",
+        "fast-check",
+        "model checking",
+        "tla+",
+        "qa agent",
+        "computer-use qa",
+        "verification loop"
       ],
       "summary": "Make tests catch more real faults, or remove tests that provide no protection.",
       "path": "improve/tests.md"
