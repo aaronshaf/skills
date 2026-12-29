@@ -571,7 +571,8 @@
       "symptoms": [
         "need standing coding instructions",
         "report design decisions or visual progress",
-        "over-engineered fixes"
+        "over-engineered fixes",
+        "building on Cloudflare"
       ],
       "keywords": [
         "standing instructions",
@@ -586,7 +587,10 @@
         "over-engineered",
         "bloated patches",
         "bloated diffs",
-        "minimal change"
+        "minimal change",
+        "cloudflare",
+        "durable objects",
+        "durable object"
       ],
       "summary": "Guide day-to-day coding work with a short instruction set.",
       "path": "agents/working-instructions.md"

@@ -88,6 +88,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 ### [agents/working-instructions.md](agents/working-instructions.md): Lean agent working instructions
 
 - Sources: [@trq212](https://x.com/trq212/status/2136923689232855137), [@vineerpasam](https://x.com/vineerpasam/status/2137157569718468858), [@andrestaltz](https://x.com/andrestaltz/status/2133117186608865570), [@poteto](https://x.com/poteto/status/2127183911050690606), [@thorstenball](https://x.com/thorstenball/status/2127762675665113136), [@poteto](https://x.com/poteto/status/2104744961904394699), [@mattpocockuk](https://x.com/mattpocockuk/status/2115023694942662985), [@mitsuhiko](https://x.com/mitsuhiko/status/2123178624933339423), [@nateberkopec](https://x.com/nateberkopec/status/2121392732258341151), [Amazon minimal-change study](https://arxiv.org/abs/2612.04613), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036)
+- Upstream reference consulted live: [Cloudflare Patterns](https://cloudflarepatterns.com/) by [Polylane](https://polylane.com), [MIT-licensed source](https://github.com/coreplanelabs/cloudflare-patterns)
 
 ## Ops
 
