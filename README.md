@@ -10,7 +10,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | general improvement; where to start improving this repo | [improve/improve.md](improve/improve.md) | local edits; audit = read-only | medium; one module or flow |
 | wrong results or crashes; recurring regressions | [improve/bugs.md](improve/bugs.md) | local edits; audit = read-only | medium; one bug |
 | excess queries, memory, tokens, or network data; high CI or API spend | [improve/cost.md](improve/cost.md) | local edits; audit = read-only | medium; one operation |
-| long agent instructions; repeated mistakes; stale documentation | [improve/guardrails.md](improve/guardrails.md) | local edits; audit = read-only | low; one rule set |
+| long agent instructions; repeated mistakes; stale documentation; agent is too cautious | [improve/guardrails.md](improve/guardrails.md) | local edits; audit = read-only | low; one rule set |
 | duplicated or dead code; obsolete workarounds; agent clutter | [improve/simplify.md](improve/simplify.md) | local edits; audit = read-only | low; one module |
 | slow runtime, builds, or CI; slow JavaScript tooling | [improve/speed.md](improve/speed.md) | local edits; audit = read-only | medium; one operation |
 | weak, flaky, or redundant tests; outdated API mocks | [improve/tests.md](improve/tests.md) | local edits; audit = read-only | medium; one test area |

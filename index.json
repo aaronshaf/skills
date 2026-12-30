@@ -127,7 +127,8 @@
       "symptoms": [
         "long agent instructions",
         "repeated mistakes",
-        "stale documentation"
+        "stale documentation",
+        "agent is too cautious"
       ],
       "keywords": [
         "lint",
@@ -144,9 +145,15 @@
         "recurring agent mistakes",
         "agents keep repeating",
         "agent keeps repeating",
-        "inverted pyramid"
+        "inverted pyramid",
+        "overcautious",
+        "self-imposed rules",
+        "trim rules",
+        "agent is too cautious",
+        "sandbagging",
+        "memory audit"
       ],
-      "summary": "Replace checkable instructions with enforcement, prevent recurring bugs, or correct stale docs.",
+      "summary": "Replace checkable instructions with enforcement, trim stale or overcautious rules, prevent recurring bugs, or correct stale docs.",
       "path": "improve/guardrails.md"
     },
     {

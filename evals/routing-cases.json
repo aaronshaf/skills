@@ -418,5 +418,13 @@
   {
     "query": "Find cross-region latency in our app",
     "expected": "improve/speed"
+  },
+  {
+    "query": "The agent is too cautious lately and keeps narrowing my tasks, can you trim rules it made up itself",
+    "expected": "improve/guardrails"
+  },
+  {
+    "query": "Run a memory audit for self-imposed rules causing agent sandbagging",
+    "expected": "improve/guardrails"
   }
 ]

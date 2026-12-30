@@ -16,7 +16,9 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [improve/guardrails.md](improve/guardrails.md): Enforce agent rules and check documentation
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@bcherny](https://x.com/bcherny/status/2136639215517786301), [@ronanyeah](https://x.com/ronanyeah/status/2126801736925126941), [@mattpocockuk](https://x.com/mattpocockuk/status/2111708560715292675), [@simplifyinAI](https://x.com/simplifyinAI/status/2135745833790562581)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@bcherny](https://x.com/bcherny/status/2136639215517786301), [@ronanyeah](https://x.com/ronanyeah/status/2126801736925126941), [@mattpocockuk](https://x.com/mattpocockuk/status/2111708560715292675), [@simplifyinAI](https://x.com/simplifyinAI/status/2135745833790562581), [Anthropic Claude Opus 5.6 and Sonnet 5.6 System Card, "Overcaution" section](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card), [seraph (@goseraph)](https://x.com/goseraph/status/2132468153506824436)
+- Idea: Anthropic, [Claude Opus 5.6 and Sonnet 5.6 System Card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) (December 21, 2026), the "Overcaution" section under 6.1.2, informed the review that starts from project goals and removes constraints agents saved for themselves.
+- Idea: seraph ([@goseraph](https://x.com/goseraph/status/2132468153506824436)) reported on an audit of 713 agent memory files, which informed the attention to accumulating restrictions in shared memory and the later check for returning rules.
 
 ### [improve/improve.md](improve/improve.md): Improve a codebase with evidence
 
