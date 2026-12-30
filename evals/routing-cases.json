@@ -290,5 +290,21 @@
   {
     "query": "Grill me on this plan",
     "expected": "research-and-design/elicit"
+  },
+  {
+    "query": "Teach me database indexes",
+    "expected": "research-and-design/explain-system"
+  },
+  {
+    "query": "Quiz me on Rust ownership",
+    "expected": "research-and-design/explain-system"
+  },
+  {
+    "query": "Use Socratic questioning to help me master recursion",
+    "expected": "research-and-design/explain-system"
+  },
+  {
+    "query": "What is a hash table?",
+    "expected": "improve/improve"
   }
 ]

@@ -120,9 +120,10 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 - Sources: [@mattpocockuk](https://x.com/mattpocockuk/status/2122618527840354327)
 
-### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem
+### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem or tutor the user
 
-- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479)
+- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479), [Jane Street socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md)
+- Upstream reference consulted live: [Jane Street's socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) from [janestreet/agent_skills](https://github.com/janestreet/agent_skills), MIT license ([license](https://github.com/janestreet/agent_skills/blob/master/LICENSE.md)).
 
 ### [research-and-design/elicit.md](research-and-design/elicit.md): Interview me to draw out requirements, judgment, or know-how
 

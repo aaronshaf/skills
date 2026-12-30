@@ -7,7 +7,7 @@ cost: "medium"
 scope: "one topic; one live conversation"
 stacks: ["any"]
 symptoms: ["interview me before writing the PRD", "help me figure out what I actually think", "grill me on this plan"]
-keywords: ["interview me", "elicit", "elicitation", "requirements interview", "spec interview", "write the spec", "grill me", "grilling", "what I actually think", "figure out what I think", "draw out", "tacit knowledge", "tacit know-how", "capture know-how", "Socratic", "question me", "ask me questions", "PRD interview"]
+keywords: ["interview me", "elicit", "elicitation", "requirements interview", "spec interview", "write the spec", "grill me", "grilling", "what I actually think", "figure out what I think", "draw out", "tacit knowledge", "tacit know-how", "capture know-how", "Socratic interview", "question me about my", "ask me questions about my", "ask me questions before", "PRD interview"]
 summary: "Run a one-question-at-a-time interview that surfaces the user's real requirements, views, or tacit know-how, then write the result back for confirmation."
 ---
 
@@ -18,6 +18,8 @@ summary: "Run a one-question-at-a-time interview that surfaces the user's real r
 - Pushback: `{{pushback}}` — `light`, `normal` (default), or `firm`; I can change it at any time
 - Pace: `{{pace}}` — `one` question per turn (default) or `rounds` of independent questions
 - File: `{{file}}` — where to keep the running notes or draft; default: none unless I ask, or `SPEC.md` when I asked for a spec file
+
+This prompt draws out what I think. If I want to be taught, quizzed, or drilled on a topic, including by Socratic questioning, use [tutor mode](explain-system.md#tutor-to-mastery) instead.
 
 Use this when a spec, decision, piece of writing, or instruction file needs to carry my actual judgment, and before an agent fills the gaps with plausible guesses. It needs me present and answering; in an unattended run, list the open questions instead. If the request is already clear and small, say so and skip the interview.
 
