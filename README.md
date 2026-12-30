@@ -34,6 +34,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | interview me before writing the PRD; help me figure out what I actually think; grill me on this plan | [research-and-design/elicit.md](research-and-design/elicit.md) | read-only or draft; actions gated | medium; one topic; one live conversation |
 | considering adopting a library, framework, or tool | [research-and-design/evaluate-technology.md](research-and-design/evaluate-technology.md) | read-only or draft; actions gated | medium; one technology; one problem |
 | need an explanation of how a subsystem works | [research-and-design/explain-system.md](research-and-design/explain-system.md) | read-only or draft; actions gated | low; one subsystem |
+| what should a student know at a given grade; plan a K-12 or homeschool curriculum sequence | [research-and-design/k12-subjects.md](research-and-design/k12-subjects.md) | read-only or draft; actions gated | low; one K-12 grade band and subject, or a homeschool plan |
 | hard technical question needs evidence; decide whether to build a new feature | [research-and-design/research.md](research-and-design/research.md) | read-only | medium; up to 8 searches |
 | teach me a topic to mastery; quiz or drill me on a topic; help my kid learn a subject; create or adapt K-12 teaching materials; learn a concept quickly | [research-and-design/teach.md](research-and-design/teach.md) | read-only or draft; actions gated | low; one learning topic, learner, or set of teaching materials |
 <!-- generated:router:end -->

@@ -370,5 +370,45 @@
   {
     "query": "Grill me on my lesson plan for fractions",
     "expected": "research-and-design/elicit"
+  },
+  {
+    "query": "What should a 3rd grader know in math?",
+    "expected": "research-and-design/k12-subjects"
+  },
+  {
+    "query": "What should my child learn in science in sixth grade?",
+    "expected": "research-and-design/k12-subjects"
+  },
+  {
+    "query": "What does a kindergartner learn in reading?",
+    "expected": "research-and-design/k12-subjects"
+  },
+  {
+    "query": "Make a K-12 learning progression for history",
+    "expected": "research-and-design/k12-subjects"
+  },
+  {
+    "query": "Plan a classical education curriculum for my kids",
+    "expected": "research-and-design/k12-subjects"
+  },
+  {
+    "query": "I want a Charlotte Mason curriculum for high school",
+    "expected": "research-and-design/k12-subjects"
+  },
+  {
+    "query": "Help my kid with fractions",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Teach my 3rd grader fractions",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Write a lesson plan on fractions for 4th grade",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Interview me to draw out what I actually think about classical education",
+    "expected": "research-and-design/elicit"
   }
 ]

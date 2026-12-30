@@ -152,6 +152,29 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 - [Jellypod school-skills](https://github.com/Jellypod-Inc/school-skills), MIT ([license](https://github.com/Jellypod-Inc/school-skills/blob/main/LICENSE)): hint-based homework guidance that leaves graded work to the student, and classroom rubrics and study materials.
 - Referenced learning resources: [Learning Commons Knowledge Graph](https://github.com/learning-commons-org/knowledge-graph), [Khan Academy](https://www.khanacademy.org/), and [PhET Interactive Simulations](https://phet.colorado.edu/). No content from these sources was copied.
 
+### [research-and-design/k12-subjects.md](research-and-design/k12-subjects.md): K-12 subject map
+
+- Sources: [Learning Commons Knowledge Graph](https://docs.learningcommons.org/knowledge-graph/datasets/standards/us-academic-standards), [Common Core Mathematics](https://corestandards.org/wp-content/uploads/2023/09/ADA-Compliant-Math-Standards.pdf), [Common Core English Language Arts](https://corestandards.org/wp-content/uploads/2023/09/ELA_Standards1.pdf), [NGSS](https://www.nextgenscience.org/search-standards), [NCSS C3 Framework](https://www.socialstudies.org/c3), [Khan Academy](https://www.khanacademy.org/), [Illustrative Mathematics](https://im.kendallhunt.com/), [Open Up Resources math](https://www.openupresources.org/math-curricula/), [OpenStax](https://openstax.org/subjects), [PhET](https://phet.colorado.edu/en/), [OpenSciEd](https://openscied.org/instructional-materials/), [Core Knowledge Sequence](https://www.coreknowledge.org/free-resource/core-knowledge-sequence/), [CSTA computer science standards](https://csteachers.org/k12standards/), [Well-Trained Mind](https://welltrainedmind.com/a/classical-education/), [AmblesideOnline](https://amblesideonline.org/curriculum/), [human-skill-tree K-12](https://github.com/24kchengYe/human-skill-tree/tree/master/skills)
+- The grade-band map and prerequisite chains are an original summary informed by these standards and curricula. No content was copied.
+
+- [Learning Commons Knowledge Graph](https://docs.learningcommons.org/knowledge-graph/datasets/standards/us-academic-standards): code MIT; data licensed per dataset, including CC BY 4.0, CC0, and restricted content ([terms](https://github.com/learning-commons-org/knowledge-graph/blob/main/LICENSE.md)).
+- [Common Core Mathematics](https://corestandards.org/wp-content/uploads/2023/09/ADA-Compliant-Math-Standards.pdf): NGA Center and CCSSO public license, with a separate commercial license ([terms](https://thecorestandards.org/public-license/)).
+- [Common Core English Language Arts](https://corestandards.org/wp-content/uploads/2023/09/ELA_Standards1.pdf): NGA Center and CCSSO public license, with a separate commercial license ([terms](https://thecorestandards.org/public-license/)).
+- [NGSS](https://www.nextgenscience.org/search-standards): copyrighted; free educational use granted to states, schools, teachers, and nonprofits under the NGSS Public License ([terms](https://www.nextgenscience.org/ngss-trademarks-and-copyright/ngss-trademarks-and-copyright)).
+- [NCSS C3 Framework](https://www.socialstudies.org/c3): NCSS permits free reproduction with citation ([terms](https://www.socialstudies.org/c3)).
+- [Khan Academy](https://www.khanacademy.org/): mostly CC BY-NC-SA ([terms](https://support.khanacademy.org/hc/en-us/articles/202262954-Can-I-use-Khan-Academy-s-videos-name-materials-links-in-my-project)).
+- [Illustrative Mathematics](https://im.kendallhunt.com/): original IM K–12 Math CC BY 4.0; newer v.360 CC BY-NC 4.0 ([terms](https://illustrativemathematics.org/licensing-information/)).
+- [Open Up Resources math](https://www.openupresources.org/math-curricula/): varies by curriculum and edition, including CC BY 4.0 and CC BY-NC 4.0 ([terms](https://www.openupresources.org/help-support/licensing-questions/)).
+- [OpenStax](https://openstax.org/subjects): mostly CC BY-NC-SA 4.0; some earlier editions CC BY ([terms](https://openstax.org/license)).
+- [PhET](https://phet.colorado.edu/en/): CC BY-NC for the current simulation library ([terms](https://phetsims.substack.com/p/a-small-change-to-support-a-big-mission)).
+- [OpenSciEd](https://openscied.org/instructional-materials/): middle school CC BY 4.0; elementary and high school CC BY-NC ([terms](https://openscied.org/knowledge/what-does-it-mean-that-these-units-are-licensed-as-cc-by-4-0/)).
+- [Core Knowledge Sequence](https://www.coreknowledge.org/free-resource/core-knowledge-sequence/): CC BY-NC-SA 4.0 for materials Core Knowledge marks as covered; other material requires permission ([terms](https://www.coreknowledge.org/terms-of-use/)).
+- [CSTA computer science standards](https://csteachers.org/k12standards/): custom terms allowing noncommercial reuse, attribution, and share-alike ([terms](https://csteachers.org/k12standards/)).
+- [Well-Trained Mind](https://welltrainedmind.com/a/classical-education/): copyrighted, all rights reserved; free to read ([terms](https://welltrainedmind.com/a/classical-education/)).
+- [AmblesideOnline](https://amblesideonline.org/curriculum/): copyrighted; free private use, no public republication or commercial use ([terms](https://www.amblesideonline.org/license)).
+- [human-skill-tree K-12](https://github.com/24kchengYe/human-skill-tree/tree/master/skills): AGPL-3.0-or-later; SKILL.md files also available under MIT ([terms](https://github.com/24kchengYe/human-skill-tree/blob/master/LICENSE)).
+- Susan Wise Bauer's [classical approach to history](https://welltrainedmind.com/a/a-classical-approach-to-history/), copyrighted by Well Trained Mind Press, informed the optional classical history cycle.
+
 ## Notes
 
 - [danielwh2/improve](https://github.com/danielwh2/improve) inspired the structure of the `improve/` lenses. Those prompts were rewritten in original wording during the originality pass.
