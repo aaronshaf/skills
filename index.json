@@ -835,6 +835,44 @@
       "path": "research-and-design/design.md"
     },
     {
+      "id": "research-and-design/elicit",
+      "title": "Interview me to draw out requirements, judgment, or know-how",
+      "category": "research-and-design",
+      "mode": "gated",
+      "cost": "medium",
+      "scope": "one topic; one live conversation",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "interview me before writing the PRD",
+        "help me figure out what I actually think",
+        "grill me on this plan"
+      ],
+      "keywords": [
+        "interview me",
+        "elicit",
+        "elicitation",
+        "requirements interview",
+        "spec interview",
+        "write the spec",
+        "grill me",
+        "grilling",
+        "what I actually think",
+        "figure out what I think",
+        "draw out",
+        "tacit knowledge",
+        "tacit know-how",
+        "capture know-how",
+        "Socratic",
+        "question me",
+        "ask me questions",
+        "PRD interview"
+      ],
+      "summary": "Run a one-question-at-a-time interview that surfaces the user's real requirements, views, or tacit know-how, then write the result back for confirmation.",
+      "path": "research-and-design/elicit.md"
+    },
+    {
       "id": "research-and-design/evaluate-technology",
       "title": "Evaluate a technology against a real problem",
       "category": "research-and-design",

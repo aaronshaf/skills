@@ -124,6 +124,12 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 - Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479)
 
+### [research-and-design/elicit.md](research-and-design/elicit.md): Interview me to draw out requirements, judgment, or know-how
+
+- Sources: [@nurijanian](https://x.com/nurijanian/status/2124406133427167445), [Matt Pocock's /grilling](https://www.aihero.dev/skills-grilling), [@trq212](https://x.com/trq212/status/2005315279455142243), [Addy Osmani's interview-me](https://github.com/addyosmani/agent-skills/blob/main/skills/interview-me/SKILL.md), [Hermes Field Kit interview-me](https://github.com/asimons81/hermes-field-kit/blob/main/skills/interview-me/SKILL.md)
+- Also informed by: [Matt Pocock's /grill-me](https://www.aihero.dev/skills-grill-me) and [/grill-with-docs](https://www.aihero.dev/skills-grill-with-docs), [Sorbh/interview-me](https://github.com/Sorbh/interview-me), [d-wwei/Product-Prd-Skill](https://github.com/d-wwei/Product-Prd-Skill), and [curiositech/windags-skills tacit expertise elicitation](https://github.com/curiositech/windags-skills).
+- Ideas: interview methods named by George Nurijanian, including John Flanagan's critical incident technique, Rob Fitzpatrick's *The Mom Test*, the cognitive interview (Ronald Fisher and Edward Geiselman), laddering (Thomas Reynolds and Jonathan Gutman), George Kelly's repertory grid, Gary Klein's Critical Decision Method, David Grove's Clean Language, and saturation from grounded theory (Barney Glaser and Anselm Strauss).
+
 ### [research-and-design/research.md](research-and-design/research.md): Research a technical problem
 
 - Sources: [@kitlangton](https://x.com/kitlangton/status/2137251262165111275), [@GuillaumeBardet](https://x.com/GuillaumeBardet/status/2118657239217041552), [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413)

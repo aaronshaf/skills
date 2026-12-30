@@ -278,5 +278,17 @@
   {
     "query": "Audit my harness for rot after a model upgrade",
     "expected": "ops/agent-environment-audit"
+  },
+  {
+    "query": "Interview me before writing the PRD",
+    "expected": "research-and-design/elicit"
+  },
+  {
+    "query": "Help me figure out what I actually think about this",
+    "expected": "research-and-design/elicit"
+  },
+  {
+    "query": "Grill me on this plan",
+    "expected": "research-and-design/elicit"
   }
 ]

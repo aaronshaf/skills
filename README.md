@@ -31,6 +31,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | network access may be too broad | [ops/network-access.md](ops/network-access.md) | read-only | low; one access policy |
 | backlog of stale issues and pull requests | [ops/triage.md](ops/triage.md) | read-only or draft; actions gated | medium; up to 100 issues and PRs |
 | design, build, or review a UI; write or modernize HTML, CSS, or client-side JS; custom T3 frontend | [research-and-design/design.md](research-and-design/design.md) | local drafts; further action gated | medium; one screen or frontend feature; up to 3 options |
+| interview me before writing the PRD; help me figure out what I actually think; grill me on this plan | [research-and-design/elicit.md](research-and-design/elicit.md) | read-only or draft; actions gated | medium; one topic; one live conversation |
 | considering adopting a library, framework, or tool | [research-and-design/evaluate-technology.md](research-and-design/evaluate-technology.md) | read-only or draft; actions gated | medium; one technology; one problem |
 | need an explanation of how a subsystem works | [research-and-design/explain-system.md](research-and-design/explain-system.md) | read-only or draft; actions gated | low; one subsystem |
 | hard technical question needs evidence; decide whether to build a new feature | [research-and-design/research.md](research-and-design/research.md) | read-only | medium; up to 8 searches |

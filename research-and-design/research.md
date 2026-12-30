@@ -19,7 +19,7 @@ summary: "Synthesize evidence on a hard problem and propose a decisive experimen
 
 ## General research
 
-1. Define the question, constraints, and decision the research should inform. Split into at most 4 subquestions.
+1. Define the question, constraints, and decision the research should inform. Split into at most 4 subquestions. If the question depends on my unstated goals or preferences, draw them out first with the [elicitation interview](elicit.md).
 2. Search across primary documentation, papers, source code, and specialized practitioner writing. When comparing products or approaches, include user complaints alongside primary sources, and identify assumptions shared across the field and evidence that would overturn them. Include evidence that challenges the leading answer. Stop early when further searches repeat findings.
 3. Prefer original sources. Note dates and applicability. Separate established facts, source claims, and your inferences; record disagreements.
 4. Synthesize the answer with citations, compare up to 3 viable approaches, and recommend one with tradeoffs and confidence.

@@ -51,7 +51,7 @@ Work through one choice, such as an approach, dependency, design, or plan. Spend
 5. **Recommend and record.** Give the recommendation, the main reason, and a confidence level, separating evidence from assumptions. Before acting, and before the outcome is known, write a short record: the decision, the alternatives rejected and why, the expected result, the observation that would show it was wrong, the condition under which to stop or reverse it, and a review date. If the project keeps decision records, draft it there as proposed until I accept it; otherwise include it in the report.
 6. **Review.** At the review date, compare the outcome with the recorded expectation and stopping condition. Judge the quality of the reasoning separately from luck. Suggest updating the principles or goals only when the lesson applies beyond this choice.
 
-To judge a proposed feature against this guidance, use [evaluating a new idea](../research-and-design/research.md#evaluating-a-new-idea).
+To judge a proposed feature against this guidance, use [evaluating a new idea](../research-and-design/research.md#evaluating-a-new-idea). If my own goals, priorities, or reasoning behind the choice are still unclear, first draw them out with the [elicitation interview](../research-and-design/elicit.md).
 
 ## Rules
 
