@@ -679,14 +679,15 @@
       "id": "ops/agent-environment-audit",
       "title": "Audit an agent development environment",
       "category": "ops",
-      "mode": "read-only",
+      "mode": "gated",
       "cost": "medium",
       "scope": "one authorized environment",
       "stacks": [
         "any"
       ],
       "symptoms": [
-        "agent development environment has accumulated clutter or exposed credentials"
+        "agent development environment has accumulated clutter or exposed credentials",
+        "agent setup became unnecessary after a model upgrade"
       ],
       "keywords": [
         "agent environment",
@@ -695,9 +696,16 @@
         "old worktrees",
         "unused mcp",
         "leftover processes",
-        "exposed credentials"
+        "exposed credentials",
+        "harness rot",
+        "stale skills",
+        "prune stale",
+        "ablation",
+        "ablate skills",
+        "obsolete instructions",
+        "model upgrade"
       ],
-      "summary": "Inventory an authorized development environment and propose safe cleanup and credential handling.",
+      "summary": "Inventory an authorized development environment, propose safe cleanup, or test which agent setup items are still useful.",
       "path": "ops/agent-environment-audit.md"
     },
     {

@@ -26,7 +26,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | agent instructions and skills are duplicated across repositories | [agents/shared-agent-home.md](agents/shared-agent-home.md) | read-only | medium; up to 10 named repos |
 | agents waste compute or repeat tool calls | [agents/workflow-audit.md](agents/workflow-audit.md) | read-only | medium; up to 20 sessions |
 | need standing coding instructions; report design decisions or visual progress; over-engineered fixes; building on Cloudflare | [agents/working-instructions.md](agents/working-instructions.md) | standing instructions | low; one coding task |
-| agent development environment has accumulated clutter or exposed credentials | [ops/agent-environment-audit.md](ops/agent-environment-audit.md) | read-only | medium; one authorized environment |
+| agent development environment has accumulated clutter or exposed credentials; agent setup became unnecessary after a model upgrade | [ops/agent-environment-audit.md](ops/agent-environment-audit.md) | read-only or draft; actions gated | medium; one authorized environment |
 | CI failed on main; need CI failure alerts | [ops/ci-failures.md](ops/ci-failures.md) | read-only or draft; actions gated | low; one workflow or run |
 | network access may be too broad | [ops/network-access.md](ops/network-access.md) | read-only | low; one access policy |
 | backlog of stale issues and pull requests | [ops/triage.md](ops/triage.md) | read-only or draft; actions gated | medium; up to 100 issues and PRs |

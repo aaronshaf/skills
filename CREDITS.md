@@ -95,7 +95,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [ops/agent-environment-audit.md](ops/agent-environment-audit.md): Audit an agent development environment
 
-- Sources: [@brian_lovin](https://x.com/brian_lovin/status/2119464457935945758), [@1Password](https://x.com/1Password/status/2121410540467609744)
+- Sources: [@brian_lovin](https://x.com/brian_lovin/status/2119464457935945758), [@1Password](https://x.com/1Password/status/2121410540467609744), [Patrick Toulme](https://x.com/PatrickToulme/status/2137622937284833301)
 
 ### [ops/ci-failures.md](ops/ci-failures.md): Diagnose CI failures from webhooks
 
@@ -140,3 +140,4 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 - [Alex Lavaee (@alexlavaee)](https://x.com/alexlavaee/status/2137976549903409194) inspired the proof-driven development, implementation-proof, differential-testing, and automated mutation-testing guidance in [improve/tests.md](improve/tests.md).
 - Letta's [Studying Swarm Architectures](https://www.letta.com/blog/studying-swarm-architectures/) ([announcement](https://x.com/Letta_AI/status/2137912782268068219)) inspired the guidance on choosing how workers communicate, budgeting for peer communication, and checking code-defined workflows in [agents/orchestrator.md](agents/orchestrator.md).
 - Peter Albert of Viktor ([@peter_albert_](https://x.com/peter_albert_/status/2137927959788859579)) inspired the guidance in [agents/orchestrator.md](agents/orchestrator.md) on choosing between one agent and multiple agents, dedicated coordinators for ongoing work, flat coordination, and communication across projects.
+- [Patrick Toulme (@PatrickToulme)](https://x.com/PatrickToulme/status/2137622937284833301) inspired the periodic ablation of skills, MCP servers, and agent instructions in [ops/agent-environment-audit.md](ops/agent-environment-audit.md).

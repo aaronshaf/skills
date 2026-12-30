@@ -270,5 +270,13 @@
   {
     "query": "Set up a coordinator agent for an ongoing metric",
     "expected": "agents/orchestrator"
+  },
+  {
+    "query": "Prune stale skills and AGENTS.md",
+    "expected": "ops/agent-environment-audit"
+  },
+  {
+    "query": "Audit my harness for rot after a model upgrade",
+    "expected": "ops/agent-environment-audit"
   }
 ]
