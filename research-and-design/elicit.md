@@ -19,7 +19,7 @@ summary: "Run a one-question-at-a-time interview that surfaces the user's real r
 - Pace: `{{pace}}` — `one` question per turn (default) or `rounds` of independent questions
 - File: `{{file}}` — where to keep the running notes or draft; default: none unless I ask, or `SPEC.md` when I asked for a spec file
 
-This prompt draws out what I think. If I want to be taught, quizzed, or drilled on a topic, including by Socratic questioning, use [tutor mode](explain-system.md#tutor-to-mastery) instead. If a teacher wants classroom materials created or adapted, use [Create teaching materials](explain-system.md#create-teaching-materials).
+This prompt draws out what I think. If I want to be taught, quizzed, or drilled on a topic, including by Socratic questioning, use [tutor mode](teach.md#tutor-to-mastery) instead. If a teacher wants classroom materials created or adapted, use [Create teaching materials](teach.md#create-teaching-materials).
 
 Use this when a spec, decision, piece of writing, or instruction file needs to carry my actual judgment, and before an agent fills the gaps with plausible guesses. It needs me present and answering; in an unattended run, list the open questions instead. If the request is already clear and small, say so and skip the interview.
 

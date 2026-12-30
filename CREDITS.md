@@ -120,12 +120,9 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 - Sources: [@mattpocockuk](https://x.com/mattpocockuk/status/2122618527840354327)
 
-### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem, tutor the user, or create teaching materials
+### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem
 
-- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479), [Jane Street socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md), [Learning Commons agent-skills](https://github.com/learning-commons-org/agent-skills/tree/main/skills), [Anthropic k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills)
-- Upstream reference consulted live: [Jane Street's socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) from [janestreet/agent_skills](https://github.com/janestreet/agent_skills), MIT license ([license](https://github.com/janestreet/agent_skills/blob/master/LICENSE.md)).
-- Upstream reference consulted live: [Learning Commons' K-12 teacher skills](https://github.com/learning-commons-org/agent-skills/tree/main/skills), Apache-2.0 ([license](https://github.com/learning-commons-org/agent-skills/blob/main/LICENSE)).
-- Upstream reference consulted live: [Anthropic's k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills), co-developed with Learning Commons for Claude for Teachers, Apache-2.0 ([license](https://github.com/anthropics/k12-teacher-skills/blob/main/LICENSE)).
+- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479)
 
 ### [research-and-design/elicit.md](research-and-design/elicit.md): Interview me to draw out requirements, judgment, or know-how
 
@@ -136,6 +133,24 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 ### [research-and-design/research.md](research-and-design/research.md): Research a technical problem
 
 - Sources: [@kitlangton](https://x.com/kitlangton/status/2137251262165111275), [@GuillaumeBardet](https://x.com/GuillaumeBardet/status/2118657239217041552), [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413)
+
+### [research-and-design/teach.md](research-and-design/teach.md): Teach and learn
+
+- Sources: [Jane Street socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md), [Learning Commons agent-skills](https://github.com/learning-commons-org/agent-skills/tree/main/skills), [Anthropic k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills), [human-skill-tree](https://github.com/24kchengYe/human-skill-tree/tree/master/skills), [education-agent-skills](https://github.com/GarethManning/education-agent-skills), [Openclaw-Study-Coach](https://github.com/X-RayLuan/Openclaw-Study-Coach), [Sharan0516/socratic-tutor](https://github.com/Sharan0516/socratic-tutor), [learning-studio](https://github.com/SparkedbyAmie/learning-studio), [deep-learn](https://github.com/shbhatnagar/deep-learn/blob/main/skills/deep-learn/SKILL.md), [Matt Pocock teach](https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md), [henkisdabro tutor](https://github.com/henkisdabro/wookstar-claude-plugins/tree/main/plugins/tutor), [socratic-teaching-scaffolds](https://github.com/lyndonkl/claude/blob/main/skills/socratic-teaching-scaffolds/SKILL.md), [Jellypod school-skills](https://github.com/Jellypod-Inc/school-skills)
+- [Jane Street socratic-tutor](https://github.com/janestreet/agent_skills), MIT ([license](https://github.com/janestreet/agent_skills/blob/master/LICENSE.md)): diagnostic placement, one-question turns, mastery evidence, and saving and resuming sessions.
+- [Learning Commons agent-skills](https://github.com/learning-commons-org/agent-skills), Apache-2.0 ([license](https://github.com/learning-commons-org/agent-skills/blob/main/LICENSE)): grounding lessons in standards, aligning student work and scoring, and reviewing and fixing lessons.
+- [Anthropic k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills), Apache-2.0 ([license](https://github.com/anthropics/k12-teacher-skills/blob/main/LICENSE)): teacher preparation, differentiated lessons that keep a common objective, and misconception-based checks.
+- [human-skill-tree](https://github.com/24kchengYe/human-skill-tree), AGPL-3.0-or-later, with SKILL.md files also available under MIT ([license](https://github.com/24kchengYe/human-skill-tree/blob/master/LICENSE)): matching study techniques to the task, multiple representations in math, and adapting to different curricula.
+- [education-agent-skills](https://github.com/GarethManning/education-agent-skills), CC BY-SA 4.0 ([license](https://github.com/GarethManning/education-agent-skills/blob/main/LICENSE)): retrieval before re-teaching, graduated hints, error diagnosis, confidence calibration, teach-back, unassisted checks, and spacing and interleaving.
+- [Openclaw-Study-Coach](https://github.com/X-RayLuan/Openclaw-Study-Coach), MIT ([license](https://github.com/X-RayLuan/Openclaw-Study-Coach/blob/main/LICENSE)): grade-dependent tone, subject-specific tutoring, and short activities parents can do with children.
+- [Sharan0516/socratic-tutor](https://github.com/Sharan0516/socratic-tutor), no license found: age bands, hands-on experiments, simulations, and responding to disengagement.
+- [learning-studio](https://github.com/SparkedbyAmie/learning-studio), CC BY 4.0 ([license](https://github.com/SparkedbyAmie/learning-studio/blob/main/LICENSE)): parent-created printable packets, gradually increasing difficulty, and using learners' interests.
+- [deep-learn](https://github.com/shbhatnagar/deep-learn), MIT ([license](https://github.com/shbhatnagar/deep-learn/blob/main/LICENSE)): prerequisite trees, layered why-questions, diagrams, and plain-language explanations.
+- [Matt Pocock teach](https://github.com/mattpocock/skills), MIT ([license](https://github.com/mattpocock/skills/blob/main/LICENSE)): tying lessons to the learner's purpose, using trusted sources, and reusable lessons and learning records.
+- [henkisdabro tutor](https://github.com/henkisdabro/wookstar-claude-plugins), MIT ([license](https://github.com/henkisdabro/wookstar-claude-plugins/blob/main/LICENSE)): teaching before testing new material, grading reasoning, targeted repairs, and review intervals.
+- [socratic-teaching-scaffolds](https://github.com/lyndonkl/claude), MIT ([license](https://github.com/lyndonkl/claude/blob/main/LICENSE)): fading from modeled examples through partial work to independent practice, and explaining when questions stall.
+- [Jellypod school-skills](https://github.com/Jellypod-Inc/school-skills), MIT ([license](https://github.com/Jellypod-Inc/school-skills/blob/main/LICENSE)): hint-based homework guidance that leaves graded work to the student, and classroom rubrics and study materials.
+- Referenced learning resources: [Learning Commons Knowledge Graph](https://github.com/learning-commons-org/knowledge-graph), [Khan Academy](https://www.khanacademy.org/), and [PhET Interactive Simulations](https://phet.colorado.edu/). No content from these sources was copied.
 
 ## Notes
 

@@ -902,19 +902,16 @@
     },
     {
       "id": "research-and-design/explain-system",
-      "title": "Explain a subsystem, tutor the user, or create teaching materials",
+      "title": "Explain a subsystem",
       "category": "research-and-design",
       "mode": "gated",
       "cost": "low",
-      "scope": "one subsystem, learning topic, or classroom lesson",
+      "scope": "one subsystem",
       "stacks": [
         "any"
       ],
       "symptoms": [
-        "need an explanation of how a subsystem works",
-        "teach me a topic to mastery",
-        "quiz or drill me on a topic",
-        "create or adapt K-12 teaching materials"
+        "need an explanation of how a subsystem works"
       ],
       "keywords": [
         "explain system",
@@ -924,7 +921,62 @@
         "walk me through",
         "diagram this",
         "explain the code",
-        "interactive illustration",
+        "interactive illustration"
+      ],
+      "summary": "Explain one subsystem with a concise, source-linked description and a diagram.",
+      "path": "research-and-design/explain-system.md"
+    },
+    {
+      "id": "research-and-design/research",
+      "title": "Research a technical problem",
+      "category": "research-and-design",
+      "mode": "read-only",
+      "cost": "medium",
+      "scope": "up to 8 searches",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "hard technical question needs evidence",
+        "decide whether to build a new feature"
+      ],
+      "keywords": [
+        "research",
+        "investigate",
+        "compare libraries",
+        "which library",
+        "literature",
+        "papers",
+        "tradeoffs between",
+        "evaluate options",
+        "should we build",
+        "evaluate this feature",
+        "evaluate this idea",
+        "new feature idea",
+        "validate this idea",
+        "empirical research"
+      ],
+      "summary": "Synthesize evidence on a hard problem and propose a decisive experiment.",
+      "path": "research-and-design/research.md"
+    },
+    {
+      "id": "research-and-design/teach",
+      "title": "Teach and learn",
+      "category": "research-and-design",
+      "mode": "gated",
+      "cost": "low",
+      "scope": "one learning topic, learner, or set of teaching materials",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "teach me a topic to mastery",
+        "quiz or drill me on a topic",
+        "help my kid learn a subject",
+        "create or adapt K-12 teaching materials",
+        "learn a concept quickly"
+      ],
+      "keywords": [
         "teach me",
         "tutor me",
         "tutoring",
@@ -969,43 +1021,77 @@
         "classroom materials",
         "K-12 teacher",
         "K-12 teachers",
-        "k12-teacher-skills"
+        "k12-teacher-skills",
+        "teach my kid",
+        "teach my kids",
+        "teach my child",
+        "teach my children",
+        "teach my son",
+        "teach my daughter",
+        "teach my student",
+        "help my kid",
+        "help my kids",
+        "help my child",
+        "help my children",
+        "help my son",
+        "help my daughter",
+        "help my student",
+        "tutor my kid",
+        "tutor my kids",
+        "tutor my child",
+        "tutor my son",
+        "tutor my daughter",
+        "tutor my student",
+        "explain to my kid",
+        "explain to my child",
+        "explain this to my kid",
+        "explain this to my child",
+        "my kid learn",
+        "my kids learn",
+        "my child learn",
+        "my children learn",
+        "my son learn",
+        "my daughter learn",
+        "homeschool",
+        "homeschooling",
+        "help me learn",
+        "help me study",
+        "study plan",
+        "learn quickly",
+        "worksheet",
+        "worksheets",
+        "learning packet",
+        "learning packets",
+        "homeschool packet",
+        "differentiate these materials",
+        "differentiate this worksheet",
+        "differentiate the worksheet",
+        "differentiate my lessons",
+        "differentiated worksheets",
+        "differentiated activities",
+        "differentiated materials",
+        "tiered lesson",
+        "tiered lessons",
+        "grading rubric",
+        "create a rubric",
+        "write a rubric",
+        "make a rubric",
+        "quiz for my students",
+        "reading passage",
+        "reading passages",
+        "spaced review",
+        "resume my lessons",
+        "teach a lesson",
+        "teaching my students",
+        "learn the basics of",
+        "learn this quickly",
+        "explain to help me learn",
+        "I want to learn quickly",
+        "teach me quickly",
+        "help me understand quickly"
       ],
-      "summary": "Explain one subsystem with a concise, source-linked description and a diagram, tutor the user to mastery using Jane Street's live Socratic tutor, or help a teacher create K-12 materials using live skills from Learning Commons and Anthropic.",
-      "path": "research-and-design/explain-system.md"
-    },
-    {
-      "id": "research-and-design/research",
-      "title": "Research a technical problem",
-      "category": "research-and-design",
-      "mode": "read-only",
-      "cost": "medium",
-      "scope": "up to 8 searches",
-      "stacks": [
-        "any"
-      ],
-      "symptoms": [
-        "hard technical question needs evidence",
-        "decide whether to build a new feature"
-      ],
-      "keywords": [
-        "research",
-        "investigate",
-        "compare libraries",
-        "which library",
-        "literature",
-        "papers",
-        "tradeoffs between",
-        "evaluate options",
-        "should we build",
-        "evaluate this feature",
-        "evaluate this idea",
-        "new feature idea",
-        "validate this idea",
-        "empirical research"
-      ],
-      "summary": "Synthesize evidence on a hard problem and propose a decisive experiment.",
-      "path": "research-and-design/research.md"
+      "summary": "Tutor a learner or child to mastery, create teaching materials for a teacher or parent, or teach one concept quickly, grounded in reliable sources.",
+      "path": "research-and-design/teach.md"
     }
   ]
 }

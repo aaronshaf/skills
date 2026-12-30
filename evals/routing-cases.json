@@ -293,15 +293,15 @@
   },
   {
     "query": "Teach me database indexes",
-    "expected": "research-and-design/explain-system"
+    "expected": "research-and-design/teach"
   },
   {
     "query": "Quiz me on Rust ownership",
-    "expected": "research-and-design/explain-system"
+    "expected": "research-and-design/teach"
   },
   {
     "query": "Use Socratic questioning to help me master recursion",
-    "expected": "research-and-design/explain-system"
+    "expected": "research-and-design/teach"
   },
   {
     "query": "What is a hash table?",
@@ -309,14 +309,66 @@
   },
   {
     "query": "Write a lesson plan on fractions for my 5th graders",
-    "expected": "research-and-design/explain-system"
+    "expected": "research-and-design/teach"
   },
   {
     "query": "Differentiate this lesson for my mixed-level science class",
-    "expected": "research-and-design/explain-system"
+    "expected": "research-and-design/teach"
   },
   {
     "query": "Create formative checks and an exit ticket for my students on ratios",
-    "expected": "research-and-design/explain-system"
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Tutor me on probability",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Drill me on Spanish verbs",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Help my kid learn fractions",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Help my child learn to read",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Teach my daughter about the water cycle",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Create a worksheet on decimals for my 4th grader",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Differentiate this worksheet for my students",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Align this worksheet to my state standards",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Help me understand quickly how photosynthesis works",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Help me learn the basics of supply and demand",
+    "expected": "research-and-design/teach"
+  },
+  {
+    "query": "Socratic interview: help me clarify my product idea",
+    "expected": "research-and-design/elicit"
+  },
+  {
+    "query": "Interview me to draw out how I teach beginners",
+    "expected": "research-and-design/elicit"
+  },
+  {
+    "query": "Grill me on my lesson plan for fractions",
+    "expected": "research-and-design/elicit"
   }
 ]
