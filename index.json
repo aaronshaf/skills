@@ -556,7 +556,9 @@
         "any"
       ],
       "symptoms": [
-        "user wants work delegated to multiple agents"
+        "user wants work delegated to multiple agents",
+        "decide whether to use one agent or multiple agents",
+        "set up a coordinator for an ongoing responsibility"
       ],
       "keywords": [
         "orchestrate",
@@ -571,7 +573,13 @@
         "talk to each other",
         "communicate with each other",
         "peer-to-peer agents",
-        "dynamic workflows"
+        "dynamic workflows",
+        "coordinator",
+        "coordinator agent",
+        "ongoing metric",
+        "standing responsibility",
+        "one agent or multiple agents",
+        "do I need multiple agents"
       ],
       "summary": "Delegate a task to workers and return concise summaries and decisions.",
       "path": "agents/orchestrator.md"

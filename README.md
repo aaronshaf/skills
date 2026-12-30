@@ -22,7 +22,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | add or merge prompts; audit unused skills | [agents/curate-prompts.md](agents/curate-prompts.md) | local edits; audit = read-only | low; up to 20 prompts or skills |
 | agents need to make decisions like the maintainers; define project goals; test whether agents share our judgment; help decide between options; stress-test a plan before committing | [agents/decision-framework.md](agents/decision-framework.md) | read-only or draft; actions gated | medium; one project; up to 100 commits |
 | agents repeatedly fail the same task | [agents/evals-from-history.md](agents/evals-from-history.md) | local drafts; further action gated | high; 3–5 eval cases |
-| user wants work delegated to multiple agents | [agents/orchestrator.md](agents/orchestrator.md) | delegated local edits | high; up to 3 workers |
+| user wants work delegated to multiple agents; decide whether to use one agent or multiple agents; set up a coordinator for an ongoing responsibility | [agents/orchestrator.md](agents/orchestrator.md) | delegated local edits | high; up to 3 workers |
 | agent instructions and skills are duplicated across repositories | [agents/shared-agent-home.md](agents/shared-agent-home.md) | read-only | medium; up to 10 named repos |
 | agents waste compute or repeat tool calls | [agents/workflow-audit.md](agents/workflow-audit.md) | read-only | medium; up to 20 sessions |
 | need standing coding instructions; report design decisions or visual progress; over-engineered fixes; building on Cloudflare | [agents/working-instructions.md](agents/working-instructions.md) | standing instructions | low; one coding task |

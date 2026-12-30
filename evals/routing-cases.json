@@ -262,5 +262,13 @@
   {
     "query": "Should my subagents talk to each other?",
     "expected": "agents/orchestrator"
+  },
+  {
+    "query": "Do I need multiple agents for this?",
+    "expected": "agents/orchestrator"
+  },
+  {
+    "query": "Set up a coordinator agent for an ongoing metric",
+    "expected": "agents/orchestrator"
   }
 ]
