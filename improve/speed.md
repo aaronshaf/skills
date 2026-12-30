@@ -7,7 +7,7 @@ cost: "medium"
 scope: "one operation"
 stacks: ["any"]
 symptoms: ["slow runtime, builds, or CI", "slow JavaScript tooling"]
-keywords: ["slow", "latency", "performance", "faster", "speed up", "startup time", "build time", "ci takes", "sequential awaits", "parallelize requests", "bottleneck", "bottlenecks", "theory of constraints", "optimize ci", "optimize our ci", "ci optimization", "parallel steps", "slow github actions", "post-merge checks", "agent ci audit", "ci score", "score ci", "slow checkout", "slow checkouts", "slow lint", "slow linting", "slow eslint", "eslint cache", "oxlint", "biome", "vitest", "jest"]
+keywords: ["slow", "latency", "performance", "faster", "speed up", "startup time", "build time", "ci takes", "sequential awaits", "parallelize requests", "bottleneck", "bottlenecks", "theory of constraints", "optimize ci", "optimize our ci", "ci optimization", "parallel steps", "slow github actions", "post-merge checks", "agent ci audit", "ci score", "score ci", "slow checkout", "slow checkouts", "slow lint", "slow linting", "slow eslint", "eslint cache", "oxlint", "biome", "vitest", "jest", "where does our infra run", "where does our infrastructure run", "infrastructure placement", "cross-region latency", "cross region latency", "datacenter latency", "network path latency"]
 summary: "Make the same work finish faster."
 ---
 
@@ -35,6 +35,12 @@ summary: "Make the same work finish faster."
 
 - **Sequential async work:** find independent operations awaited one after another in a hot path. Run them concurrently with a bounded limit, preserving required ordering, error behavior, and rate limits.
 
+- **Infrastructure placement:** keep this check read-only in every mode. Only inspect and propose; get my approval before migrating anything.
+  - **Inventory:** locate each deployed component and key dependency by region and datacenter, including databases, caches, queues, auth, object storage, LLM APIs, and observability. Start with Terraform and other IaC, wrangler, fly, and vercel settings, Kubernetes manifests, database connection hosts, and DNS, then compare against provider consoles and APIs and third-party SaaS endpoint documentation. Label each location **verified** (confirmed by a provider or other direct evidence) or **inferred**. Redact credentials and keep private topology out of public output.
+  - **Paths:** follow each critical flow from the caller through every service. Identify transitions between datacenters, regions, or continents, and count the round trips on each. Separate concurrent calls from sequential ones: many dependent database queries to another region multiply that network delay.
+  - **Timing:** measure from the calling service where possible, using a small number of `traceroute`, `mtr`, `ping`, and `curl` probes (DNS, connect, TLS, and first-byte timings), plus `Server-Timing` headers or existing traces. Probe only systems I am authorized to test. For paths you can't measure, use published inter-region round-trip times and label those values as estimates.
+  - **Fixes:** call out edge compute that repeatedly calls a database in one region. Estimate egress and cross-zone transfer charges as well as delay. Rank proposals by critical-path latency saved multiplied by request volume: put dependent services together, add read replicas or caching, batch or pipeline queries, or switch to regional endpoints. Note consistency and cost tradeoffs.
+
 ## Challenge and verify
 
 - Before tuning small details, drop unnecessary work, combine repeated work, or take work out of the sequence the caller waits on.
@@ -61,4 +67,4 @@ For edits: result (or "No verified improvement"), files, reproducible before/aft
 
 Merge and deduplicate audit findings into one list (max 10), ranked by **severity** (critical/high/medium/low). Include **file** (path + line/symbol), **evidence**, **suggested_fix**, and **follow_up_prompt** (id or none). See [findings schema](../schemas/findings.md).
 
-Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)
+Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078), [Daniel Lockyer (@DanielLockyer)](https://x.com/DanielLockyer/status/2138274910799605949)

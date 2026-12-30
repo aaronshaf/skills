@@ -231,7 +231,14 @@
         "oxlint",
         "biome",
         "vitest",
-        "jest"
+        "jest",
+        "where does our infra run",
+        "where does our infrastructure run",
+        "infrastructure placement",
+        "cross-region latency",
+        "cross region latency",
+        "datacenter latency",
+        "network path latency"
       ],
       "summary": "Make the same work finish faster.",
       "path": "improve/speed.md"

@@ -29,7 +29,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [improve/speed.md](improve/speed.md): Speed up runtime, builds, or CI
 
-- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078)
+- Sources: [danielwh2/improve](https://github.com/danielwh2/improve), [@theo](https://x.com/theo/status/2136193758953976207), [@theo](https://x.com/theo/status/2136193768747589704), [@voidzerodev](https://x.com/voidzerodev/status/2135723066466472221), [@_dylanga](https://x.com/_dylanga/status/2117099613022732412), [@nachoiacovino](https://x.com/nachoiacovino/status/2137625620565631036), [@JinjingLiang](https://x.com/JinjingLiang/status/2107573324150984949), [@yonasbe](https://x.com/yonasbe/status/2135434669302620551), [@BHolmesDev](https://x.com/BHolmesDev/status/2138010573598032078), [Daniel Lockyer (@DanielLockyer)](https://x.com/DanielLockyer/status/2138274910799605949)
 - Idea: Eliyahu M. Goldratt's Theory of Constraints: a system's throughput is limited by its single biggest bottleneck, so relieve that bottleneck first and then remeasure.
 
 ### [improve/tests.md](improve/tests.md): Improve or prune tests
