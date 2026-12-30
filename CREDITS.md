@@ -120,10 +120,12 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 - Sources: [@mattpocockuk](https://x.com/mattpocockuk/status/2122618527840354327)
 
-### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem or tutor the user
+### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem, tutor the user, or create teaching materials
 
-- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479), [Jane Street socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md)
+- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479), [Jane Street socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md), [Learning Commons agent-skills](https://github.com/learning-commons-org/agent-skills/tree/main/skills), [Anthropic k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills)
 - Upstream reference consulted live: [Jane Street's socratic-tutor](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) from [janestreet/agent_skills](https://github.com/janestreet/agent_skills), MIT license ([license](https://github.com/janestreet/agent_skills/blob/master/LICENSE.md)).
+- Upstream reference consulted live: [Learning Commons' K-12 teacher skills](https://github.com/learning-commons-org/agent-skills/tree/main/skills), Apache-2.0 ([license](https://github.com/learning-commons-org/agent-skills/blob/main/LICENSE)).
+- Upstream reference consulted live: [Anthropic's k12-teacher-skills](https://github.com/anthropics/k12-teacher-skills), co-developed with Learning Commons for Claude for Teachers, Apache-2.0 ([license](https://github.com/anthropics/k12-teacher-skills/blob/main/LICENSE)).
 
 ### [research-and-design/elicit.md](research-and-design/elicit.md): Interview me to draw out requirements, judgment, or know-how
 

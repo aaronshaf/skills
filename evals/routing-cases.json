@@ -306,5 +306,17 @@
   {
     "query": "What is a hash table?",
     "expected": "improve/improve"
+  },
+  {
+    "query": "Write a lesson plan on fractions for my 5th graders",
+    "expected": "research-and-design/explain-system"
+  },
+  {
+    "query": "Differentiate this lesson for my mixed-level science class",
+    "expected": "research-and-design/explain-system"
+  },
+  {
+    "query": "Create formative checks and an exit ticket for my students on ratios",
+    "expected": "research-and-design/explain-system"
   }
 ]
