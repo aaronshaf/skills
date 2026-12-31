@@ -458,5 +458,9 @@
   {
     "query": "Set up design tokens and a typography scale",
     "expected": "research-and-design/design"
+  },
+  {
+    "query": "Find recent discussions about what users think of this library",
+    "expected": "research-and-design/research"
   }
 ]

@@ -146,7 +146,7 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [research-and-design/research.md](research-and-design/research.md): Research a technical problem
 
-- Sources: [@kitlangton](https://x.com/kitlangton/status/2137251262165111275), [@GuillaumeBardet](https://x.com/GuillaumeBardet/status/2118657239217041552), [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413)
+- Sources: [@kitlangton](https://x.com/kitlangton/status/2137251262165111275), [@GuillaumeBardet](https://x.com/GuillaumeBardet/status/2118657239217041552), [@poteto](https://x.com/poteto/status/2137630422595231887), [@Voxyz_ai](https://x.com/Voxyz_ai/status/2137641376598630413), [Matt Van Horn's last30days](https://github.com/mvanhorn/last30days-skill)
 
 ### [research-and-design/teach.md](research-and-design/teach.md): Teach and learn
 

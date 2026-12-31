@@ -1156,7 +1156,8 @@
       ],
       "symptoms": [
         "hard technical question needs evidence",
-        "decide whether to build a new feature"
+        "decide whether to build a new feature",
+        "need recent community feedback or trends"
       ],
       "keywords": [
         "research",
@@ -1172,7 +1173,13 @@
         "evaluate this idea",
         "new feature idea",
         "validate this idea",
-        "empirical research"
+        "empirical research",
+        "last30days",
+        "recent discussions",
+        "community sentiment",
+        "user sentiment",
+        "what people are saying",
+        "recent user feedback"
       ],
       "summary": "Synthesize evidence on a hard problem and propose a decisive experiment.",
       "path": "research-and-design/research.md"
