@@ -127,7 +127,8 @@ Each prompt also keeps its own `Sources:` line. This page collects those links a
 
 ### [research-and-design/explain-system.md](research-and-design/explain-system.md): Explain a subsystem
 
-- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479)
+- Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479), [Sam Rose (@samwho)](https://x.com/samwho/status/2138314134546440269)
+- Idea: Sam Rose's thread inspired the interaction, accessibility, and rendering guidance for interactive illustrations.
 
 ### [research-and-design/elicit.md](research-and-design/elicit.md): Interview me to draw out requirements, judgment, or know-how
 
