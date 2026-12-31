@@ -446,5 +446,17 @@
   {
     "query": "Run Lighthouse and a screen reader check on our site",
     "expected": "review/chrome-devtools"
+  },
+  {
+    "query": "Improve the design taste of this dashboard",
+    "expected": "research-and-design/design"
+  },
+  {
+    "query": "Make it more premium using real design references",
+    "expected": "research-and-design/design"
+  },
+  {
+    "query": "Set up design tokens and a typography scale",
+    "expected": "research-and-design/design"
   }
 ]

@@ -13,6 +13,6 @@ description: Design, build, or review UI, or write HTML, CSS, and client-side Ja
    ```
 
    If the library is inaccessible, report the access problem; don't substitute other copies or expose credentials.
-2. Follow that prompt. For design work, consult both Hallmark and Impeccable live, plus the conditional landing-page and React references. Apply the library's visual defaults and precedence rules.
+2. Follow that prompt. For design work, start from concrete references and design tokens, and consult both Hallmark and Impeccable live, plus the conditional references it lists. Apply the library's visual defaults and precedence rules.
 3. For any HTML, CSS, or client-side JS, search and read [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) before coding, and prefer native browser features. Use the `web` variant when the task doesn't involve visual design.
 4. Implement only changes the user requested. Verify the result, and report the references used and any deviations from the visual defaults.

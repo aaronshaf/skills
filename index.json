@@ -884,9 +884,17 @@
         "web platform",
         "modern web guidance",
         "hallmark",
-        "impeccable"
+        "impeccable",
+        "taste",
+        "design taste",
+        "anti-slop",
+        "design tokens",
+        "design system",
+        "typography",
+        "visual hierarchy",
+        "design references"
       ],
-      "summary": "Design, build, or review restrained interfaces using live design and web-platform guidance.",
+      "summary": "Design, build, or review restrained interfaces from concrete references and tokens, using live design and web-platform guidance.",
       "path": "research-and-design/design.md"
     },
     {
