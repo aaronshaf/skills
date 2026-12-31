@@ -21,6 +21,8 @@ summary: "Make the same work finish faster."
 - Time one complete operation, beginning when the caller starts it and ending when the caller can use the result. Include later work that the caller still has to wait for. Record how large the input was, the conditions on the machine, and whether caches were empty or already populated.
 - Profile typical input, then split time into startup, network or disk, processing, and UI updates. Test relevant adverse conditions locally with bounded load: large datasets, slow or dropped network, constrained CPU or memory, and contention. Order the candidates by how much they would help and how risky they are. Apply the Theory of Constraints: relieve the single bottleneck on the end-to-end critical path first, using existing capacity before adding resources. Skip changes that won't improve the whole operation, and remeasure after each fix to find the next bottleneck.
 
+For web pages, use [Chrome DevTools QA](../review/chrome-devtools.md#inspect) to profile loading, interactions, rendering, and unused JavaScript or CSS.
+
 ## Optional focus areas
 
 - **CI:** rely on job summaries I supply, or on local runs. Follow the critical path, including queues; total worker time is cost, not elapsed time. Look for duplicate jobs, missing or stale caches, unnecessary setup, and independent jobs that can run in parallel. Preserve required checks unless I approve a specific change. Estimate CI savings only from supplied data and label them. For triggers, canceling superseded runs, CI billing, and API limits, see [cost](cost.md). For test selection and sharding, see [tests](tests.md). For workflow security, see [merge risk](../review/merge-risk.md).

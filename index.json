@@ -366,6 +366,47 @@
       "path": "review/architecture.md"
     },
     {
+      "id": "review/chrome-devtools",
+      "title": "Test web pages with Chrome DevTools",
+      "category": "review",
+      "mode": "edit-or-audit",
+      "cost": "medium",
+      "scope": "one page or user flow",
+      "stacks": [
+        "any"
+      ],
+      "symptoms": [
+        "web app or page needs browser QA",
+        "tire-kick a web page"
+      ],
+      "keywords": [
+        "chrome devtools",
+        "devtools",
+        "dev tools",
+        "tire-kick",
+        "tire kicking",
+        "tire-kicking",
+        "browser qa",
+        "web app qa",
+        "ui qa",
+        "core web vitals",
+        "lighthouse",
+        "paint flashing",
+        "web accessibility",
+        "screen reader",
+        "voiceover",
+        "cdp",
+        "chrome developer tools",
+        "test this page",
+        "test this web app",
+        "test this website",
+        "qa this page",
+        "qa this web app"
+      ],
+      "summary": "Verify a running web page in Chrome and find defects under realistic and adverse conditions.",
+      "path": "review/chrome-devtools.md"
+    },
+    {
       "id": "review/critical-flows",
       "title": "Protect a critical user flow",
       "category": "review",

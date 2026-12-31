@@ -426,5 +426,25 @@
   {
     "query": "Run a memory audit for self-imposed rules causing agent sandbagging",
     "expected": "improve/guardrails"
+  },
+  {
+    "query": "Use Chrome DevTools to verify this page",
+    "expected": "review/chrome-devtools"
+  },
+  {
+    "query": "Tire-kick this web app",
+    "expected": "review/chrome-devtools"
+  },
+  {
+    "query": "This web page needs browser QA",
+    "expected": "review/chrome-devtools"
+  },
+  {
+    "query": "Measure Core Web Vitals and check for layout shifts",
+    "expected": "review/chrome-devtools"
+  },
+  {
+    "query": "Run Lighthouse and a screen reader check on our site",
+    "expected": "review/chrome-devtools"
   }
 ]

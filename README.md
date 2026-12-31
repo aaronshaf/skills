@@ -16,6 +16,7 @@ Public library of reusable prompts and skills for coding, research, and operatio
 | weak, flaky, or redundant tests; outdated API mocks | [improve/tests.md](improve/tests.md) | local edits; audit = read-only | medium; one test area |
 | agents misuse tools, CLIs, or MCP servers | [review/agent-interfaces.md](review/agent-interfaces.md) | read-only | medium; one tool set, CLI, or MCP server |
 | large or unfamiliar codebase; architecture review; hard-to-navigate codebase | [review/architecture.md](review/architecture.md) | read-only | medium; one layer per approval |
+| web app or page needs browser QA; tire-kick a web page | [review/chrome-devtools.md](review/chrome-devtools.md) | local edits; audit = read-only | medium; one page or user flow |
 | critical user flow lacks protection | [review/critical-flows.md](review/critical-flows.md) | local edits; audit = read-only | high; one critical flow |
 | pull request or diff needs a pre-merge risk review; GitHub Actions workflows need a security review | [review/merge-risk.md](review/merge-risk.md) | read-only | low; one diff or pull request |
 | invalid states or race conditions; partial failures or unsafe deploys; silent errors or conflicting data | [review/reliability.md](review/reliability.md) | read-only | medium; one lens; up to 5 flows |
@@ -65,7 +66,7 @@ Defaults: single agent, local uncommitted edits, and approval for destructive, p
 
 <!-- generated:categories:start -->
 - [improve/](improve/README.md) — Make one verified improvement in the target repo.
-- [review/](review/README.md) — Review architecture, reliability, agent interfaces, and changes before merging, or protect a critical flow.
+- [review/](review/README.md) — Review architecture, reliability, agent interfaces, web pages in the browser, and changes before merging, or protect a critical flow.
 - [agents/](agents/README.md) — Configure, coordinate, evaluate, and maintain agents and prompts.
 - [ops/](ops/README.md) — Diagnose CI failures, triage repository work, and audit access and agent environments.
 - [research-and-design/](research-and-design/README.md) — Investigate technical questions, evaluate technologies, explain systems, or explore interfaces.

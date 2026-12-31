@@ -29,8 +29,7 @@ For tutoring, lessons, or teaching materials, use [Teach and learn](teach.md) in
    - Animate with CSS or the Web Animations API instead of per-frame `requestAnimationFrame` updates: the browser can move suitable animations to the GPU, and some browsers cap frame callbacks below the display's refresh rate. Use `IntersectionObserver` to pause animations that are offscreen.
    - Reserve canvas for cases that need it. Match its pixel size to `window.devicePixelRatio` and track changes to that ratio with `matchMedia` (zoom or moving between screens). Redraw immediately whenever resizing changes the canvas `width` or `height`, since this erases it and would otherwise cause flicker.
    - Run heavy computation in a [Web Worker](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API); use [OffscreenCanvas](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas) if that work includes canvas drawing.
-   - Check accessibility with Chrome DevTools' accessibility tree and by listening with a screen reader (VoiceOver on macOS). In DevTools, also emulate color-vision deficiencies, low contrast, and blurred vision; disable emulation afterward.
-   - Open DevTools' Rendering panel and enable paint flashing to catch and eliminate redundant redraws. Treat its FPS meter with caution for DOM-heavy animation, since open DevTools reduces the frame rate. If Chrome DevTools MCP is available, profile the illustration and optimize for 60 fps under 4x CPU throttling.
+   - Verify the illustration with [Chrome DevTools QA](../review/chrome-devtools.md), covering accessibility, vision emulation, and rendering; aim for 60 fps under 4x CPU throttling.
 5. Return the explanation directly when used alone. In a multi-prompt audit, attach it as a short note to the shared findings and report inconsistencies between code and documentation as findings.
 
 Don't change product code.

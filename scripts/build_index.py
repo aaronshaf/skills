@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {
     "improve": ("Improve", "Make one verified improvement in the target repo.",
                 "Modes: default = one improvement plus at most one more; quick = one candidate; ambitious = aim well beyond the usual target; audit = read-only."),
-    "review": ("Review", "Review architecture, reliability, agent interfaces, and changes before merging, or protect a critical flow.", ""),
+    "review": ("Review", "Review architecture, reliability, agent interfaces, web pages in the browser, and changes before merging, or protect a critical flow.", ""),
     "agents": ("Agents", "Configure, coordinate, evaluate, and maintain agents and prompts.",
                "Read agent history only when the user provides or authorizes it."),
     "ops": ("Operations", "Diagnose CI failures, triage repository work, and audit access and agent environments.", ""),
