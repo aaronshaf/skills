@@ -462,5 +462,13 @@
   {
     "query": "Find recent discussions about what users think of this library",
     "expected": "research-and-design/research"
+  },
+  {
+    "query": "Make a code tour for new contributors",
+    "expected": "research-and-design/explain-system"
+  },
+  {
+    "query": "Walk me through this PR",
+    "expected": "research-and-design/explain-system"
   }
 ]

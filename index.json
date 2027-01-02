@@ -974,7 +974,8 @@
         "any"
       ],
       "symptoms": [
-        "need an explanation of how a subsystem works"
+        "need an explanation of how a subsystem works",
+        "help a person understand a pull request or code change"
       ],
       "keywords": [
         "explain system",
@@ -984,7 +985,15 @@
         "walk me through",
         "diagram this",
         "explain the code",
-        "interactive illustration"
+        "interactive illustration",
+        "code tour",
+        "code tours",
+        "pr tour",
+        "walk me through this pr",
+        "walk me through this pull request",
+        "walk me through this change",
+        "explain this pr",
+        "explain this diff"
       ],
       "summary": "Explain one subsystem with a concise, source-linked description and a diagram.",
       "path": "research-and-design/explain-system.md"

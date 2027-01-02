@@ -6,8 +6,8 @@ mode: "gated"
 cost: "low"
 scope: "one subsystem"
 stacks: ["any"]
-symptoms: ["need an explanation of how a subsystem works"]
-keywords: ["explain system", "explain this system", "explain this subsystem", "explain how", "walk me through", "diagram this", "explain the code", "interactive illustration"]
+symptoms: ["need an explanation of how a subsystem works", "help a person understand a pull request or code change"]
+keywords: ["explain system", "explain this system", "explain this subsystem", "explain how", "walk me through", "diagram this", "explain the code", "interactive illustration", "code tour", "code tours", "pr tour", "walk me through this pr", "walk me through this pull request", "walk me through this change", "explain this pr", "explain this diff"]
 summary: "Explain one subsystem with a concise, source-linked description and a diagram."
 ---
 
@@ -20,6 +20,7 @@ For tutoring, lessons, or teaching materials, use [Teach and learn](teach.md) in
 
 1. Trace the main entry point through the relevant code. Start with one or two sentences stating what the subsystem does.
 2. Explain components, data flow, or state transitions in short, precise sentences. Define necessary domain terms once. Cite files and symbols, and label assumptions or unverified behavior.
+   - To help a person understand a pull request or code change, use [GitHub's code-tour](https://github.com/github/awesome-copilot/tree/main/skills/code-tour) to guide them step by step through specific files and lines in the [Microsoft CodeTour](https://github.com/microsoft/codetour) VS Code extension; write the tour file or install tools only with my approval.
 3. Add one small diagram, preferably Mermaid, containing only the relationships needed to answer the question and any important failure paths.
 4. Only in interactive mode, if stepping through behavior would help, create a small local vector illustration outside the working tree or in a location I approve. Support pausing, scrubbing forward, and stepping backward. Use neutral colors and synthetic data.
    - Default to plain HTML, SVG, CSS, and JavaScript, even for charts, to retain direct control over every detail.
@@ -46,4 +47,4 @@ Don't change product code.
 
 Merge and deduplicate audit findings into one list (max 10), ranked by **severity** (critical/high/medium/low). Include **file** (path + line/symbol), **evidence**, **suggested_fix**, and **follow_up_prompt** (id or none). See [findings schema](../schemas/findings.md).
 
-Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479), [Sam Rose (@samwho)](https://x.com/samwho/status/2138314134546440269)
+Sources: [@karpathy](https://x.com/karpathy/status/2105819303471976479), [Sam Rose (@samwho)](https://x.com/samwho/status/2138314134546440269), [GitHub's code-tour](https://github.com/github/awesome-copilot/tree/main/skills/code-tour), [Microsoft CodeTour](https://github.com/microsoft/codetour)
